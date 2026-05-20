@@ -1,0 +1,690 @@
+{
+  "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run": {
+    "values": {
+      "OneDrive": {
+        "data": "\"C:\\Users\\SND\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe\" /background",
+        "type": 1
+      },
+      "Microsoft Edge Update": {
+        "data": "\"C:\\Users\\SND\\AppData\\Local\\Microsoft\\EdgeUpdate\\1.3.233.3\\MicrosoftEdgeUpdateCore.exe\"",
+        "type": 1
+      },
+      "MySQL Notifier": {
+        "data": "C:\\Program Files (x86)\\MySQL\\MySQL Notifier 1.1\\MySqlNotifier.exe",
+        "type": 1
+      },
+      "Teams": {
+        "data": "\"C:\\Users\\SND\\AppData\\Local\\Microsoft\\WindowsApps\\MSTeams_8wekyb3d8bbwe\\ms-teams.exe\" msteams:system-initiated",
+        "type": 1
+      },
+      "MicrosoftEdgeAutoLaunch_2081F21382983486A661595D57EB0CF7": {
+        "data": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --no-startup-window --win-session-start",
+        "type": 1
+      }
+    },
+    "hash": "ca20b4840c6485cd83777e5aac7ab04040db2459c04f3448b60d7870de5da25f",
+    "timestamp": "2026-05-15T11:25:38.887908"
+  },
+  "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce": {
+    "values": {},
+    "hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "timestamp": "2026-05-15T11:25:38.887958"
+  },
+  "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run": {
+    "values": {
+      "SecurityHealth": {
+        "data": "%windir%\\system32\\SecurityHealthSystray.exe",
+        "type": 2
+      },
+      "WavesSvc": {
+        "data": "\"C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\wavesapo11de.inf_amd64_c6cd4cf632788a8e\\WavesSvc64.exe\" -Jack",
+        "type": 1
+      }
+    },
+    "hash": "e2f740314a7a03ec625dde06950fc4220f18fa186217eaf4f9fbe735251bed3e",
+    "timestamp": "2026-05-15T11:25:38.887995"
+  },
+  "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce": {
+    "values": {},
+    "hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "timestamp": "2026-05-15T11:25:38.888016"
+  },
+  "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\RunServices": {
+    "values": {},
+    "hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "timestamp": "2026-05-15T11:25:38.888032"
+  },
+  "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows Defender": {
+    "values": {},
+    "hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "timestamp": "2026-05-15T11:25:38.888050"
+  },
+  "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Real-Time Protection": {
+    "values": {},
+    "hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "timestamp": "2026-05-15T11:25:38.888064"
+  },
+  "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System": {
+    "values": {
+      "ConsentPromptBehaviorAdmin": {
+        "data": "5",
+        "type": 4
+      },
+      "ConsentPromptBehaviorEnhancedAdmin": {
+        "data": "1",
+        "type": 4
+      },
+      "ConsentPromptBehaviorUser": {
+        "data": "3",
+        "type": 4
+      },
+      "DSCAutomationHostEnabled": {
+        "data": "2",
+        "type": 4
+      },
+      "EnableCursorSuppression": {
+        "data": "1",
+        "type": 4
+      },
+      "EnableFullTrustStartupTasks": {
+        "data": "2",
+        "type": 4
+      },
+      "EnableInstallerDetection": {
+        "data": "1",
+        "type": 4
+      },
+      "EnableLUA": {
+        "data": "1",
+        "type": 4
+      },
+      "EnableSecureUIAPaths": {
+        "data": "1",
+        "type": 4
+      },
+      "EnableUIADesktopToggle": {
+        "data": "0",
+        "type": 4
+      },
+      "EnableUwpStartupTasks": {
+        "data": "2",
+        "type": 4
+      },
+      "EnableVirtualization": {
+        "data": "1",
+        "type": 4
+      },
+      "PromptOnSecureDesktop": {
+        "data": "1",
+        "type": 4
+      },
+      "SupportFullTrustStartupTasks": {
+        "data": "1",
+        "type": 4
+      },
+      "SupportUwpStartupTasks": {
+        "data": "1",
+        "type": 4
+      },
+      "TypeOfAdminApprovalMode": {
+        "data": "1",
+        "type": 4
+      },
+      "ValidateAdminCodeSignatures": {
+        "data": "0",
+        "type": 4
+      },
+      "undockwithoutlogon": {
+        "data": "1",
+        "type": 4
+      }
+    },
+    "hash": "8bdf6dade38005820ef532a6a81476766af74fe761a8f1c1de29af660489e3b2",
+    "timestamp": "2026-05-15T11:25:38.888149"
+  },
+  "HKLM\\SYSTEM\\CurrentControlSet\\Services\\SharedAccess\\Parameters\\FirewallPolicy\\StandardProfile": {
+    "values": {
+      "DisableNotifications": {
+        "data": "0",
+        "type": 4
+      },
+      "EnableFirewall": {
+        "data": "1",
+        "type": 4
+      }
+    },
+    "hash": "efcfe82d756786271865e6aa397b6d4566202e6203890d5af6500d44d01b7f5c",
+    "timestamp": "2026-05-15T11:25:38.888183"
+  },
+  "HKLM\\SYSTEM\\CurrentControlSet\\Services\\SharedAccess\\Parameters\\FirewallPolicy\\DomainProfile": {
+    "values": {
+      "DisableNotifications": {
+        "data": "0",
+        "type": 4
+      },
+      "EnableFirewall": {
+        "data": "1",
+        "type": 4
+      }
+    },
+    "hash": "efcfe82d756786271865e6aa397b6d4566202e6203890d5af6500d44d01b7f5c",
+    "timestamp": "2026-05-15T11:25:38.888207"
+  },
+  "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon": {
+    "values": {
+      "AutoRestartShell": {
+        "data": "1",
+        "type": 4
+      },
+      "Background": {
+        "data": "0 0 0",
+        "type": 1
+      },
+      "CachedLogonsCount": {
+        "data": "10",
+        "type": 1
+      },
+      "DebugServerCommand": {
+        "data": "no",
+        "type": 1
+      },
+      "DisableBackButton": {
+        "data": "1",
+        "type": 4
+      },
+      "EnableSIHostIntegration": {
+        "data": "1",
+        "type": 4
+      },
+      "ForceUnlockLogon": {
+        "data": "0",
+        "type": 4
+      },
+      "LegalNoticeCaption": {
+        "data": "",
+        "type": 1
+      },
+      "LegalNoticeText": {
+        "data": "",
+        "type": 1
+      },
+      "PasswordExpiryWarning": {
+        "data": "5",
+        "type": 4
+      },
+      "PowerdownAfterShutdown": {
+        "data": "0",
+        "type": 1
+      },
+      "PreCreateKnownFolders": {
+        "data": "{A520A1A4-1780-4FF6-BD18-167343C5AF16}",
+        "type": 1
+      },
+      "ReportBootOk": {
+        "data": "1",
+        "type": 1
+      },
+      "Shell": {
+        "data": "explorer.exe",
+        "type": 1
+      },
+      "ShellAppRuntime": {
+        "data": "ShellAppRuntime.exe",
+        "type": 1
+      },
+      "ShellCritical": {
+        "data": "0",
+        "type": 4
+      },
+      "ShellInfrastructure": {
+        "data": "sihost.exe",
+        "type": 1
+      },
+      "SiHostCritical": {
+        "data": "0",
+        "type": 4
+      },
+      "SiHostReadyTimeOut": {
+        "data": "0",
+        "type": 4
+      },
+      "SiHostRestartCountLimit": {
+        "data": "0",
+        "type": 4
+      },
+      "SiHostRestartTimeGap": {
+        "data": "0",
+        "type": 4
+      },
+      "Userinit": {
+        "data": "C:\\WINDOWS\\system32\\userinit.exe,",
+        "type": 1
+      },
+      "VMApplet": {
+        "data": "SystemPropertiesPerformance.exe /pagefile",
+        "type": 1
+      },
+      "WinStationsDisabled": {
+        "data": "0",
+        "type": 1
+      },
+      "LastLogOffEndTimePerfCounter": {
+        "data": "351934330413",
+        "type": 11
+      },
+      "ShutdownFlags": {
+        "data": "131123",
+        "type": 4
+      },
+      "DisableCad": {
+        "data": "1",
+        "type": 4
+      },
+      "EnableFirstLogonAnimation": {
+        "data": "1",
+        "type": 4
+      },
+      "AutoLogonSID": {
+        "data": "S-1-5-21-2669609703-1037664123-816522342-1004",
+        "type": 1
+      },
+      "LastUsedUsername": {
+        "data": "SNDas",
+        "type": 1
+      }
+    },
+    "hash": "ab6cab6727256d23be69600756add8c87fd0fa60840eb4367b7bcbd2fba7f42b",
+    "timestamp": "2026-05-15T11:25:38.888340"
+  },
+  "HKCU\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon": {
+    "values": {
+      "ExcludeProfileDirs": {
+        "data": "AppData\\Local;AppData\\LocalLow;$Recycle.Bin;OneDrive;Work Folders",
+        "type": 1
+      },
+      "BuildNumber": {
+        "data": "26200",
+        "type": 4
+      },
+      "FirstLogon": {
+        "data": "0",
+        "type": 4
+      },
+      "ParseAutoexec": {
+        "data": "1",
+        "type": 1
+      }
+    },
+    "hash": "68c8b57d0dd0eb2ecad674885de0cdb4f225a1e75e9042ca43f47d072085723a",
+    "timestamp": "2026-05-15T11:25:38.888373"
+  },
+  "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Image File Execution Options": {
+    "values": {},
+    "hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "timestamp": "2026-05-15T11:25:38.888387"
+  },
+  "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Windows": {
+    "values": {
+      "": {
+        "data": "mnmsrvc",
+        "type": 1
+      },
+      "AppInit_DLLs": {
+        "data": "",
+        "type": 1
+      },
+      "DdeSendTimeout": {
+        "data": "0",
+        "type": 4
+      },
+      "DesktopHeapLogging": {
+        "data": "1",
+        "type": 4
+      },
+      "DeviceNotSelectedTimeout": {
+        "data": "15",
+        "type": 1
+      },
+      "DwmInputUsesIoCompletionPort": {
+        "data": "1",
+        "type": 4
+      },
+      "EnableDwmInputProcessing": {
+        "data": "7",
+        "type": 4
+      },
+      "GDIProcessHandleQuota": {
+        "data": "10000",
+        "type": 4
+      },
+      "IconServiceLib": {
+        "data": "IconCodecService.dll",
+        "type": 1
+      },
+      "LoadAppInit_DLLs": {
+        "data": "0",
+        "type": 4
+      },
+      "NaturalInputHandler": {
+        "data": "Ninput.dll",
+        "type": 1
+      },
+      "RapidHpdTimeoutMs": {
+        "data": "3000",
+        "type": 4
+      },
+      "ShutdownWarningDialogTimeout": {
+        "data": "4294967295",
+        "type": 4
+      },
+      "Spooler": {
+        "data": "yes",
+        "type": 1
+      },
+      "TransmissionRetryTimeout": {
+        "data": "90",
+        "type": 1
+      },
+      "USERNestedWindowLimit": {
+        "data": "50",
+        "type": 4
+      },
+      "USERPostMessageLimit": {
+        "data": "10000",
+        "type": 4
+      },
+      "USERProcessHandleQuota": {
+        "data": "10000",
+        "type": 4
+      },
+      "Win32kLastWriteTime": {
+        "data": "1DCE29B22323E2B",
+        "type": 1
+      },
+      "LeakTrackingAllocatorMode": {
+        "data": "0",
+        "type": 4
+      },
+      "PoolLeakedState": {
+        "data": "0",
+        "type": 4
+      },
+      "LeakedPoolTag0": {
+        "data": "0",
+        "type": 4
+      },
+      "LeakedPoolTag1": {
+        "data": "0",
+        "type": 4
+      },
+      "LeakedPoolTag2": {
+        "data": "0",
+        "type": 4
+      },
+      "LeakedPoolTag3": {
+        "data": "0",
+        "type": 4
+      },
+      "LeakedPoolTag4": {
+        "data": "0",
+        "type": 4
+      },
+      "LeakedPoolTag5": {
+        "data": "0",
+        "type": 4
+      },
+      "LeakedPoolTag6": {
+        "data": "0",
+        "type": 4
+      },
+      "LeakedPoolTag7": {
+        "data": "0",
+        "type": 4
+      }
+    },
+    "hash": "c5c60bde153aa05c69e59bd7dc633253e2e51e110de9d1b273c1435e4cf4bb0d",
+    "timestamp": "2026-05-15T11:25:38.888527"
+  },
+  "HKLM\\SOFTWARE\\Wow6432Node\\Microsoft\\Windows NT\\CurrentVersion\\Windows": {
+    "values": {
+      "": {
+        "data": "mnmsrvc",
+        "type": 1
+      },
+      "AppInit_DLLs": {
+        "data": "",
+        "type": 1
+      },
+      "DdeSendTimeout": {
+        "data": "0",
+        "type": 4
+      },
+      "DesktopHeapLogging": {
+        "data": "1",
+        "type": 4
+      },
+      "DeviceNotSelectedTimeout": {
+        "data": "15",
+        "type": 1
+      },
+      "DwmInputUsesIoCompletionPort": {
+        "data": "1",
+        "type": 4
+      },
+      "EnableDwmInputProcessing": {
+        "data": "7",
+        "type": 4
+      },
+      "GDIProcessHandleQuota": {
+        "data": "10000",
+        "type": 4
+      },
+      "IconServiceLib": {
+        "data": "IconCodecService.dll",
+        "type": 1
+      },
+      "LoadAppInit_DLLs": {
+        "data": "0",
+        "type": 4
+      },
+      "NaturalInputHandler": {
+        "data": "Ninput.dll",
+        "type": 1
+      },
+      "RapidHpdTimeoutMs": {
+        "data": "3000",
+        "type": 4
+      },
+      "ShutdownWarningDialogTimeout": {
+        "data": "4294967295",
+        "type": 4
+      },
+      "Spooler": {
+        "data": "yes",
+        "type": 1
+      },
+      "TransmissionRetryTimeout": {
+        "data": "90",
+        "type": 1
+      },
+      "USERNestedWindowLimit": {
+        "data": "50",
+        "type": 4
+      },
+      "USERPostMessageLimit": {
+        "data": "10000",
+        "type": 4
+      },
+      "USERProcessHandleQuota": {
+        "data": "10000",
+        "type": 4
+      }
+    },
+    "hash": "4b6f67be201eba9292e6d4c1f7943dde639ed2002ecbf2809a54f0fc4cbbb372",
+    "timestamp": "2026-05-15T11:25:38.888619"
+  },
+  "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa": {
+    "values": {
+      "auditbasedirectories": {
+        "data": "0",
+        "type": 4
+      },
+      "auditbaseobjects": {
+        "data": "0",
+        "type": 4
+      },
+      "Authentication Packages": {
+        "data": "['msv1_0']",
+        "type": 7
+      },
+      "Bounds": {
+        "data": "b'\\x000\\x00\\x00\\x00 \\x00\\x00'",
+        "type": 3
+      },
+      "crashonauditfail": {
+        "data": "0",
+        "type": 4
+      },
+      "fullprivilegeauditing": {
+        "data": "b'\\x00'",
+        "type": 3
+      },
+      "LimitBlankPasswordUse": {
+        "data": "1",
+        "type": 4
+      },
+      "NoLmHash": {
+        "data": "1",
+        "type": 4
+      },
+      "Notification Packages": {
+        "data": "['scecli']",
+        "type": 7
+      },
+      "Security Packages": {
+        "data": "['\"\"']",
+        "type": 7
+      },
+      "disabledomaincreds": {
+        "data": "0",
+        "type": 4
+      },
+      "everyoneincludesanonymous": {
+        "data": "0",
+        "type": 4
+      },
+      "forceguest": {
+        "data": "0",
+        "type": 4
+      },
+      "LsaCfgFlagsDefault": {
+        "data": "0",
+        "type": 4
+      },
+      "LsaPid": {
+        "data": "1204",
+        "type": 4
+      },
+      "ProductType": {
+        "data": "6",
+        "type": 4
+      },
+      "restrictanonymous": {
+        "data": "0",
+        "type": 4
+      },
+      "restrictanonymoussam": {
+        "data": "1",
+        "type": 4
+      },
+      "SamConnectedAccountsExist": {
+        "data": "1",
+        "type": 4
+      },
+      "SecureBoot": {
+        "data": "1",
+        "type": 4
+      },
+      "IsPplAutoEnabled": {
+        "data": "2",
+        "type": 4
+      },
+      "RunAsPPL": {
+        "data": "2",
+        "type": 4
+      },
+      "RunAsPPLBoot": {
+        "data": "2",
+        "type": 4
+      }
+    },
+    "hash": "90841921f5d5b70242550f95a27e88bc4ff65b248ff3dabb68c8c0b88cf7fd57",
+    "timestamp": "2026-05-15T11:25:38.888729"
+  },
+  "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Terminal Server": {
+    "values": {
+      "AllowRemoteRPC": {
+        "data": "0",
+        "type": 4
+      },
+      "DelayConMgrTimeout": {
+        "data": "0",
+        "type": 4
+      },
+      "DeleteTempDirsOnExit": {
+        "data": "1",
+        "type": 4
+      },
+      "fDenyTSConnections": {
+        "data": "1",
+        "type": 4
+      },
+      "fSingleSessionPerUser": {
+        "data": "1",
+        "type": 4
+      },
+      "NotificationTimeOut": {
+        "data": "0",
+        "type": 4
+      },
+      "PerSessionTempDir": {
+        "data": "0",
+        "type": 4
+      },
+      "ProductVersion": {
+        "data": "5.1",
+        "type": 1
+      },
+      "RCDependentServices": {
+        "data": "['CertPropSvc', 'SessionEnv']",
+        "type": 7
+      },
+      "SnapshotMonitors": {
+        "data": "1",
+        "type": 1
+      },
+      "StartRCM": {
+        "data": "0",
+        "type": 4
+      },
+      "TSUserEnabled": {
+        "data": "0",
+        "type": 4
+      },
+      "RailShowallNotifyIcons": {
+        "data": "1",
+        "type": 4
+      },
+      "InstanceID": {
+        "data": "bc9023ec-c501-4430-965a-1109a97",
+        "type": 1
+      },
+      "GlassSessionId": {
+        "data": "3",
+        "type": 4
+      }
+    },
+    "hash": "59ebbaca76cf3a29036fd9b3dda2ce55aac46a3066e11c82a09c525cc5aab82b",
+    "timestamp": "2026-05-15T11:25:38.888804"
+  }
+}

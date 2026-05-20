@@ -1,0 +1,828 @@
+2026-05-15 09:53:27,626 [INFO] Loaded 17 keys from config.
+2026-05-15 09:53:27,691 [INFO] Baseline captured for 17 keys.
+2026-05-15 10:04:40,642 [INFO] Loaded 17 keys from config.
+2026-05-15 10:04:40,645 [INFO] Baseline saved -> C:\Users\SND\Downloads\registry_monitor\baseline.json (17 keys).
+2026-05-15 10:04:40,645 [INFO] Baseline captured for 17 keys.
+2026-05-15 10:05:00,891 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=OneDrive | data="C:\Users\SND\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background | reason=executable in writable/temp directory
+2026-05-15 10:05:00,891 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=Microsoft Edge Update | data="C:\Users\SND\AppData\Local\Microsoft\EdgeUpdate\1.3.233.3\MicrosoftEdgeUpdateCore.exe" | reason=executable in writable/temp directory
+2026-05-15 10:05:00,892 [INFO] [AUTORUN] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=MySQL Notifier | data=C:\Program Files (x86)\MySQL\MySQL Notifier 1.1\MySqlNotifier.exe
+2026-05-15 10:05:00,892 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=Teams | data="C:\Users\SND\AppData\Local\Microsoft\WindowsApps\MSTeams_8wekyb3d8bbwe\ms-teams.exe" msteams:system-initiated | reason=executable in writable/temp directory
+2026-05-15 10:05:00,892 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run | value=SecurityHealth | data=%windir%\system32\SecurityHealthSystray.exe
+2026-05-15 10:05:00,892 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run | value=WavesSvc | data="C:\WINDOWS\System32\DriverStore\FileRepository\wavesapo11de.inf_amd64_c6cd4cf632788a8e\WavesSvc64.exe" -Jack
+2026-05-15 10:05:00,893 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon | value=Shell | data=explorer.exe
+2026-05-15 10:05:00,893 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon | value=Userinit | data=C:\WINDOWS\system32\userinit.exe,
+2026-05-15 10:05:00,893 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={08165EA0-E946-11CF-9C87-00AA005127ED} | data=WebCheckWebCrawler
+2026-05-15 10:05:00,893 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={09A47860-11B0-4DA5-AFA5-26D86198A780} | data=EPP
+2026-05-15 10:05:00,893 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={0F8604A5-4ECE-4DE1-BA7D-CF10F8AA4F48} | data=Contacts folder
+2026-05-15 10:05:00,893 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={13D3C4B8-B179-4ebb-BF62-F704173E7448} | data=Windows Contact Preview Handler
+2026-05-15 10:05:00,894 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={16C2C29D-0E5F-45f3-A445-03E03F587B7D} | data=group_wab_auto_file
+2026-05-15 10:05:00,894 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={4F58F63F-244B-4c07-B29F-210BE59BE9B4} | data=.group shell extension handler
+2026-05-15 10:05:00,894 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={60254CA5-953B-11CF-8C96-00AA00B8708C} | data=Shell extensions for Windows Script Host
+2026-05-15 10:05:00,894 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={7D559C10-9FE9-11d0-93F7-00AA0059CE02} | data=Code Download Agent
+2026-05-15 10:05:00,894 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={7FC0B86E-5FA7-11d1-BC7C-00C04FD929DB} | data=WebCheck SyncMgr Handler
+2026-05-15 10:05:00,894 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={8082C5E6-4C27-48ec-A809-B8E1122E8F97} | data=.contact shell extension handler
+2026-05-15 10:05:00,895 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={92dbad9f-5025-49b0-9078-2d78f935e341} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:05:00,895 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={ABBE31D0-6DAE-11D0-BECA-00C04FD940BE} | data=Subscription Mgr
+2026-05-15 10:05:00,895 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={b9815375-5d7f-4ce2-9245-c9d4da436930} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:05:00,895 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={BFD468D2-D0A0-4bdc-878C-E69C2F5B435D} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:05:00,895 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={CF67796C-F57F-45F8-92FB-AD698826C602} | data=contact_wab_auto_file
+2026-05-15 10:05:00,895 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={E6FB5E20-DE35-11CF-9C87-00AA005127ED} | data=WebCheck
+2026-05-15 10:05:00,895 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={F5175861-2688-11d0-9C5E-00AA00A45957} | data=Subscription Folder
+2026-05-15 10:05:00,896 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={f8b8412b-dea3-4130-b36c-5e8be73106ac} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:05:00,896 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={289AF617-1CC3-42A6-926C-E6A863F0E3BA} | data=DLNA Namespace Extension
+2026-05-15 10:05:00,896 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={B41DB860-8EE4-11D2-9906-E49FADC173CA} | data=WinRAR shell extension
+2026-05-15 10:05:00,896 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={B41DB860-64E4-11D2-9906-E49FADC173CA} | data=WinRAR shell extension
+2026-05-15 10:05:00,896 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={087B3AE3-E237-4467-B8DB-5A38AB959AC9} | data=LibreOffice Infotip Handler
+2026-05-15 10:05:00,896 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={3B092F0C-7696-40E3-A80F-68D74DA84210} | data=LibreOffice Thumbnail Viewer
+2026-05-15 10:05:00,896 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={63542C48-9552-494A-84F7-73AA6A7C99C1} | data=LibreOffice Property Sheet Handler
+2026-05-15 10:05:00,896 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={AE424E85-F6DF-4910-A6A9-438797986431} | data=LibreOffice Property Handler
+2026-05-15 10:05:00,896 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={C52AF81D-F7A0-4AAB-8E87-F80A60CCD396} | data=LibreOffice Column Handler
+2026-05-15 10:05:00,897 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value= | data=mnmsrvc
+2026-05-15 10:05:00,897 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=AppInit_DLLs | data=
+2026-05-15 10:05:00,897 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DdeSendTimeout | data=0
+2026-05-15 10:05:00,898 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DesktopHeapLogging | data=1
+2026-05-15 10:05:00,898 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DeviceNotSelectedTimeout | data=15
+2026-05-15 10:05:00,898 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DwmInputUsesIoCompletionPort | data=1
+2026-05-15 10:05:00,898 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=EnableDwmInputProcessing | data=7
+2026-05-15 10:05:00,898 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=GDIProcessHandleQuota | data=10000
+2026-05-15 10:05:00,899 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=IconServiceLib | data=IconCodecService.dll
+2026-05-15 10:05:00,899 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LoadAppInit_DLLs | data=0 | reason=AppInit_DLLs loaded globally
+2026-05-15 10:05:00,899 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=NaturalInputHandler | data=Ninput.dll
+2026-05-15 10:05:00,899 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=RapidHpdTimeoutMs | data=3000
+2026-05-15 10:05:00,899 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=ShutdownWarningDialogTimeout | data=4294967295
+2026-05-15 10:05:00,900 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=Spooler | data=yes
+2026-05-15 10:05:00,900 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=TransmissionRetryTimeout | data=90
+2026-05-15 10:05:00,900 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERNestedWindowLimit | data=50
+2026-05-15 10:05:00,900 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERPostMessageLimit | data=10000
+2026-05-15 10:05:00,900 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERProcessHandleQuota | data=10000
+2026-05-15 10:05:00,901 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=Win32kLastWriteTime | data=1DCE29B22323E2B
+2026-05-15 10:05:00,901 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakTrackingAllocatorMode | data=0
+2026-05-15 10:05:00,901 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=PoolLeakedState | data=0
+2026-05-15 10:05:00,901 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag0 | data=0
+2026-05-15 10:05:00,901 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag1 | data=0
+2026-05-15 10:05:00,901 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag2 | data=0
+2026-05-15 10:05:00,901 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag3 | data=0
+2026-05-15 10:05:00,901 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag4 | data=0
+2026-05-15 10:05:00,902 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag5 | data=0
+2026-05-15 10:05:00,902 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag6 | data=0
+2026-05-15 10:05:00,902 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag7 | data=0
+2026-05-15 10:05:00,902 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value= | data=mnmsrvc
+2026-05-15 10:05:00,903 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=AppInit_DLLs | data=
+2026-05-15 10:05:00,903 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DdeSendTimeout | data=0
+2026-05-15 10:05:00,903 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DesktopHeapLogging | data=1
+2026-05-15 10:05:00,903 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DeviceNotSelectedTimeout | data=15
+2026-05-15 10:05:00,903 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DwmInputUsesIoCompletionPort | data=1
+2026-05-15 10:05:00,903 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=EnableDwmInputProcessing | data=7
+2026-05-15 10:05:00,903 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=GDIProcessHandleQuota | data=10000
+2026-05-15 10:05:00,904 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=IconServiceLib | data=IconCodecService.dll
+2026-05-15 10:05:00,904 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=LoadAppInit_DLLs | data=0 | reason=AppInit_DLLs loaded globally
+2026-05-15 10:05:00,904 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=NaturalInputHandler | data=Ninput.dll
+2026-05-15 10:05:00,904 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=RapidHpdTimeoutMs | data=3000
+2026-05-15 10:05:00,904 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=ShutdownWarningDialogTimeout | data=4294967295
+2026-05-15 10:05:00,904 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=Spooler | data=yes
+2026-05-15 10:05:00,904 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=TransmissionRetryTimeout | data=90
+2026-05-15 10:05:00,905 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERNestedWindowLimit | data=50
+2026-05-15 10:05:00,905 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERPostMessageLimit | data=10000
+2026-05-15 10:05:00,905 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERProcessHandleQuota | data=10000
+2026-05-15 10:05:00,905 [INFO] Autorun scan complete. 81 entries found (5 suspicious).
+2026-05-15 10:05:00,910 [INFO] Pattern scan complete. 0 / 17 patterns triggered.
+2026-05-15 10:05:00,936 [INFO] Scan report -> C:\Users\SND\Downloads\registry_monitor\logs\registry_report.html
+2026-05-15 10:07:31,544 [INFO] Loaded 17 keys from config.
+2026-05-15 10:07:31,569 [INFO] Monitoring 17 keys. Poll interval: 10s. Press Ctrl+C to stop.
+2026-05-15 10:09:03,455 [INFO] Loaded 17 keys from config.
+2026-05-15 10:09:03,455 [INFO] Monitoring 17 keys. Poll interval: 10s. Press Ctrl+C to stop.
+2026-05-15 10:10:51,225 [INFO] Loaded 17 keys from config.
+2026-05-15 10:10:51,229 [INFO] Baseline saved -> C:\Users\SND\Downloads\registry_monitor\baseline.json (17 keys).
+2026-05-15 10:10:51,229 [INFO] Baseline captured for 17 keys.
+2026-05-15 10:11:08,683 [INFO] Loaded 17 keys from config.
+2026-05-15 10:11:08,717 [INFO] Monitoring 17 keys. Poll interval: 10s. Press Ctrl+C to stop.
+2026-05-15 10:12:30,735 [INFO] Loaded 17 keys from config.
+2026-05-15 10:12:30,738 [INFO] Baseline saved -> C:\Users\SND\Downloads\registry_monitor\baseline.json (17 keys).
+2026-05-15 10:12:30,738 [INFO] Baseline captured for 17 keys.
+2026-05-15 10:15:50,850 [INFO] Loaded 17 keys from config.
+2026-05-15 10:15:50,853 [INFO] Baseline saved -> C:\Users\SND\Downloads\registry_monitor\baseline.json (17 keys).
+2026-05-15 10:15:50,853 [INFO] Baseline captured for 17 keys.
+2026-05-15 10:23:22,870 [INFO] Loaded 17 keys from config.
+2026-05-15 10:23:22,873 [INFO] Baseline saved -> C:\Users\SND\Downloads\registry_monitor\baseline.json (17 keys).
+2026-05-15 10:23:22,873 [INFO] Baseline captured for 17 keys.
+2026-05-15 10:23:51,679 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=OneDrive | data="C:\Users\SND\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background | reason=executable in writable/temp directory
+2026-05-15 10:23:51,679 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=Microsoft Edge Update | data="C:\Users\SND\AppData\Local\Microsoft\EdgeUpdate\1.3.233.3\MicrosoftEdgeUpdateCore.exe" | reason=executable in writable/temp directory
+2026-05-15 10:23:51,679 [INFO] [AUTORUN] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=MySQL Notifier | data=C:\Program Files (x86)\MySQL\MySQL Notifier 1.1\MySqlNotifier.exe
+2026-05-15 10:23:51,679 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=Teams | data="C:\Users\SND\AppData\Local\Microsoft\WindowsApps\MSTeams_8wekyb3d8bbwe\ms-teams.exe" msteams:system-initiated | reason=executable in writable/temp directory
+2026-05-15 10:23:51,680 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run | value=SecurityHealth | data=%windir%\system32\SecurityHealthSystray.exe
+2026-05-15 10:23:51,680 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run | value=WavesSvc | data="C:\WINDOWS\System32\DriverStore\FileRepository\wavesapo11de.inf_amd64_c6cd4cf632788a8e\WavesSvc64.exe" -Jack
+2026-05-15 10:23:51,680 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon | value=Shell | data=explorer.exe
+2026-05-15 10:23:51,680 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon | value=Userinit | data=C:\WINDOWS\system32\userinit.exe,
+2026-05-15 10:23:51,681 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={08165EA0-E946-11CF-9C87-00AA005127ED} | data=WebCheckWebCrawler
+2026-05-15 10:23:51,681 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={09A47860-11B0-4DA5-AFA5-26D86198A780} | data=EPP
+2026-05-15 10:23:51,681 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={0F8604A5-4ECE-4DE1-BA7D-CF10F8AA4F48} | data=Contacts folder
+2026-05-15 10:23:51,681 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={13D3C4B8-B179-4ebb-BF62-F704173E7448} | data=Windows Contact Preview Handler
+2026-05-15 10:23:51,681 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={16C2C29D-0E5F-45f3-A445-03E03F587B7D} | data=group_wab_auto_file
+2026-05-15 10:23:51,681 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={4F58F63F-244B-4c07-B29F-210BE59BE9B4} | data=.group shell extension handler
+2026-05-15 10:23:51,681 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={60254CA5-953B-11CF-8C96-00AA00B8708C} | data=Shell extensions for Windows Script Host
+2026-05-15 10:23:51,681 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={7D559C10-9FE9-11d0-93F7-00AA0059CE02} | data=Code Download Agent
+2026-05-15 10:23:51,682 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={7FC0B86E-5FA7-11d1-BC7C-00C04FD929DB} | data=WebCheck SyncMgr Handler
+2026-05-15 10:23:51,682 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={8082C5E6-4C27-48ec-A809-B8E1122E8F97} | data=.contact shell extension handler
+2026-05-15 10:23:51,682 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={92dbad9f-5025-49b0-9078-2d78f935e341} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:23:51,682 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={ABBE31D0-6DAE-11D0-BECA-00C04FD940BE} | data=Subscription Mgr
+2026-05-15 10:23:51,682 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={b9815375-5d7f-4ce2-9245-c9d4da436930} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:23:51,682 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={BFD468D2-D0A0-4bdc-878C-E69C2F5B435D} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:23:51,682 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={CF67796C-F57F-45F8-92FB-AD698826C602} | data=contact_wab_auto_file
+2026-05-15 10:23:51,682 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={E6FB5E20-DE35-11CF-9C87-00AA005127ED} | data=WebCheck
+2026-05-15 10:23:51,683 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={F5175861-2688-11d0-9C5E-00AA00A45957} | data=Subscription Folder
+2026-05-15 10:23:51,683 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={f8b8412b-dea3-4130-b36c-5e8be73106ac} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:23:51,683 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={289AF617-1CC3-42A6-926C-E6A863F0E3BA} | data=DLNA Namespace Extension
+2026-05-15 10:23:51,683 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={B41DB860-8EE4-11D2-9906-E49FADC173CA} | data=WinRAR shell extension
+2026-05-15 10:23:51,683 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={B41DB860-64E4-11D2-9906-E49FADC173CA} | data=WinRAR shell extension
+2026-05-15 10:23:51,683 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={087B3AE3-E237-4467-B8DB-5A38AB959AC9} | data=LibreOffice Infotip Handler
+2026-05-15 10:23:51,683 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={3B092F0C-7696-40E3-A80F-68D74DA84210} | data=LibreOffice Thumbnail Viewer
+2026-05-15 10:23:51,683 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={63542C48-9552-494A-84F7-73AA6A7C99C1} | data=LibreOffice Property Sheet Handler
+2026-05-15 10:23:51,683 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={AE424E85-F6DF-4910-A6A9-438797986431} | data=LibreOffice Property Handler
+2026-05-15 10:23:51,683 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={C52AF81D-F7A0-4AAB-8E87-F80A60CCD396} | data=LibreOffice Column Handler
+2026-05-15 10:23:51,683 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value= | data=mnmsrvc
+2026-05-15 10:23:51,684 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=AppInit_DLLs | data=
+2026-05-15 10:23:51,684 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DdeSendTimeout | data=0
+2026-05-15 10:23:51,684 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DesktopHeapLogging | data=1
+2026-05-15 10:23:51,684 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DeviceNotSelectedTimeout | data=15
+2026-05-15 10:23:51,684 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DwmInputUsesIoCompletionPort | data=1
+2026-05-15 10:23:51,684 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=EnableDwmInputProcessing | data=7
+2026-05-15 10:23:51,684 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=GDIProcessHandleQuota | data=10000
+2026-05-15 10:23:51,684 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=IconServiceLib | data=IconCodecService.dll
+2026-05-15 10:23:51,684 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LoadAppInit_DLLs | data=0 | reason=AppInit_DLLs loaded globally
+2026-05-15 10:23:51,685 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=NaturalInputHandler | data=Ninput.dll
+2026-05-15 10:23:51,685 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=RapidHpdTimeoutMs | data=3000
+2026-05-15 10:23:51,685 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=ShutdownWarningDialogTimeout | data=4294967295
+2026-05-15 10:23:51,685 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=Spooler | data=yes
+2026-05-15 10:23:51,685 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=TransmissionRetryTimeout | data=90
+2026-05-15 10:23:51,685 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERNestedWindowLimit | data=50
+2026-05-15 10:23:51,685 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERPostMessageLimit | data=10000
+2026-05-15 10:23:51,686 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERProcessHandleQuota | data=10000
+2026-05-15 10:23:51,686 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=Win32kLastWriteTime | data=1DCE29B22323E2B
+2026-05-15 10:23:51,686 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakTrackingAllocatorMode | data=0
+2026-05-15 10:23:51,686 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=PoolLeakedState | data=0
+2026-05-15 10:23:51,686 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag0 | data=0
+2026-05-15 10:23:51,686 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag1 | data=0
+2026-05-15 10:23:51,687 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag2 | data=0
+2026-05-15 10:23:51,687 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag3 | data=0
+2026-05-15 10:23:51,687 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag4 | data=0
+2026-05-15 10:23:51,687 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag5 | data=0
+2026-05-15 10:23:51,687 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag6 | data=0
+2026-05-15 10:23:51,687 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag7 | data=0
+2026-05-15 10:23:51,688 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value= | data=mnmsrvc
+2026-05-15 10:23:51,688 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=AppInit_DLLs | data=
+2026-05-15 10:23:51,688 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DdeSendTimeout | data=0
+2026-05-15 10:23:51,688 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DesktopHeapLogging | data=1
+2026-05-15 10:23:51,688 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DeviceNotSelectedTimeout | data=15
+2026-05-15 10:23:51,688 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DwmInputUsesIoCompletionPort | data=1
+2026-05-15 10:23:51,689 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=EnableDwmInputProcessing | data=7
+2026-05-15 10:23:51,689 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=GDIProcessHandleQuota | data=10000
+2026-05-15 10:23:51,689 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=IconServiceLib | data=IconCodecService.dll
+2026-05-15 10:23:51,689 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=LoadAppInit_DLLs | data=0 | reason=AppInit_DLLs loaded globally
+2026-05-15 10:23:51,689 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=NaturalInputHandler | data=Ninput.dll
+2026-05-15 10:23:51,690 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=RapidHpdTimeoutMs | data=3000
+2026-05-15 10:23:51,690 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=ShutdownWarningDialogTimeout | data=4294967295
+2026-05-15 10:23:51,690 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=Spooler | data=yes
+2026-05-15 10:23:51,690 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=TransmissionRetryTimeout | data=90
+2026-05-15 10:23:51,690 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERNestedWindowLimit | data=50
+2026-05-15 10:23:51,690 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERPostMessageLimit | data=10000
+2026-05-15 10:23:51,691 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERProcessHandleQuota | data=10000
+2026-05-15 10:23:51,691 [INFO] Autorun scan complete. 81 entries found (5 suspicious).
+2026-05-15 10:23:51,698 [INFO] Pattern scan complete. 0 / 17 patterns triggered.
+2026-05-15 10:23:51,725 [INFO] Scan report -> C:\Users\SND\Downloads\registry_monitor\logs\registry_report.html
+2026-05-15 10:28:23,876 [INFO] Loaded 17 keys from config.
+2026-05-15 10:28:23,902 [INFO] Monitoring 17 keys. Poll interval: 10s. Press Ctrl+C to stop.
+2026-05-15 10:28:23,903 [INFO] Poll cycle 1 of 5 ...
+2026-05-15 10:28:23,906 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:28:33,907 [INFO] Poll cycle 2 of 5 ...
+2026-05-15 10:28:33,909 [WARNING] [HIGH] ADDED | key=HKCU\Software\Microsoft\Windows\CurrentVersion\Run | value=TestMalware | old=None | new=C:\Users\SND\AppData\Local\Temp\fake_malware.exe
+2026-05-15 10:28:33,910 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 10:28:33,910 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:28:43,911 [INFO] Poll cycle 3 of 5 ...
+2026-05-15 10:28:43,915 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 10:28:43,916 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:29:36,156 [INFO] Loaded 17 keys from config.
+2026-05-15 10:29:36,159 [INFO] Baseline saved -> C:\Users\SND\Downloads\registry_monitor\baseline.json (17 keys).
+2026-05-15 10:29:36,159 [INFO] Baseline captured for 17 keys.
+2026-05-15 10:29:53,521 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=OneDrive | data="C:\Users\SND\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background | reason=executable in writable/temp directory
+2026-05-15 10:29:53,521 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=Microsoft Edge Update | data="C:\Users\SND\AppData\Local\Microsoft\EdgeUpdate\1.3.233.3\MicrosoftEdgeUpdateCore.exe" | reason=executable in writable/temp directory
+2026-05-15 10:29:53,521 [INFO] [AUTORUN] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=MySQL Notifier | data=C:\Program Files (x86)\MySQL\MySQL Notifier 1.1\MySqlNotifier.exe
+2026-05-15 10:29:53,521 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=Teams | data="C:\Users\SND\AppData\Local\Microsoft\WindowsApps\MSTeams_8wekyb3d8bbwe\ms-teams.exe" msteams:system-initiated | reason=executable in writable/temp directory
+2026-05-15 10:29:53,521 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=TestMalware | data=C:\Users\SND\AppData\Local\Temp\fake_malware.exe | reason=executable in writable/temp directory
+2026-05-15 10:29:53,522 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run | value=SecurityHealth | data=%windir%\system32\SecurityHealthSystray.exe
+2026-05-15 10:29:53,522 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run | value=WavesSvc | data="C:\WINDOWS\System32\DriverStore\FileRepository\wavesapo11de.inf_amd64_c6cd4cf632788a8e\WavesSvc64.exe" -Jack
+2026-05-15 10:29:53,522 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon | value=Shell | data=explorer.exe
+2026-05-15 10:29:53,522 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon | value=Userinit | data=C:\WINDOWS\system32\userinit.exe,
+2026-05-15 10:29:53,523 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={08165EA0-E946-11CF-9C87-00AA005127ED} | data=WebCheckWebCrawler
+2026-05-15 10:29:53,523 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={09A47860-11B0-4DA5-AFA5-26D86198A780} | data=EPP
+2026-05-15 10:29:53,523 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={0F8604A5-4ECE-4DE1-BA7D-CF10F8AA4F48} | data=Contacts folder
+2026-05-15 10:29:53,523 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={13D3C4B8-B179-4ebb-BF62-F704173E7448} | data=Windows Contact Preview Handler
+2026-05-15 10:29:53,523 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={16C2C29D-0E5F-45f3-A445-03E03F587B7D} | data=group_wab_auto_file
+2026-05-15 10:29:53,523 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={4F58F63F-244B-4c07-B29F-210BE59BE9B4} | data=.group shell extension handler
+2026-05-15 10:29:53,523 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={60254CA5-953B-11CF-8C96-00AA00B8708C} | data=Shell extensions for Windows Script Host
+2026-05-15 10:29:53,523 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={7D559C10-9FE9-11d0-93F7-00AA0059CE02} | data=Code Download Agent
+2026-05-15 10:29:53,523 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={7FC0B86E-5FA7-11d1-BC7C-00C04FD929DB} | data=WebCheck SyncMgr Handler
+2026-05-15 10:29:53,524 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={8082C5E6-4C27-48ec-A809-B8E1122E8F97} | data=.contact shell extension handler
+2026-05-15 10:29:53,524 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={92dbad9f-5025-49b0-9078-2d78f935e341} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:29:53,524 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={ABBE31D0-6DAE-11D0-BECA-00C04FD940BE} | data=Subscription Mgr
+2026-05-15 10:29:53,524 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={b9815375-5d7f-4ce2-9245-c9d4da436930} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:29:53,524 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={BFD468D2-D0A0-4bdc-878C-E69C2F5B435D} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:29:53,524 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={CF67796C-F57F-45F8-92FB-AD698826C602} | data=contact_wab_auto_file
+2026-05-15 10:29:53,525 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={E6FB5E20-DE35-11CF-9C87-00AA005127ED} | data=WebCheck
+2026-05-15 10:29:53,525 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={F5175861-2688-11d0-9C5E-00AA00A45957} | data=Subscription Folder
+2026-05-15 10:29:53,525 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={f8b8412b-dea3-4130-b36c-5e8be73106ac} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:29:53,525 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={289AF617-1CC3-42A6-926C-E6A863F0E3BA} | data=DLNA Namespace Extension
+2026-05-15 10:29:53,525 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={B41DB860-8EE4-11D2-9906-E49FADC173CA} | data=WinRAR shell extension
+2026-05-15 10:29:53,525 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={B41DB860-64E4-11D2-9906-E49FADC173CA} | data=WinRAR shell extension
+2026-05-15 10:29:53,525 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={087B3AE3-E237-4467-B8DB-5A38AB959AC9} | data=LibreOffice Infotip Handler
+2026-05-15 10:29:53,526 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={3B092F0C-7696-40E3-A80F-68D74DA84210} | data=LibreOffice Thumbnail Viewer
+2026-05-15 10:29:53,526 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={63542C48-9552-494A-84F7-73AA6A7C99C1} | data=LibreOffice Property Sheet Handler
+2026-05-15 10:29:53,526 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={AE424E85-F6DF-4910-A6A9-438797986431} | data=LibreOffice Property Handler
+2026-05-15 10:29:53,526 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={C52AF81D-F7A0-4AAB-8E87-F80A60CCD396} | data=LibreOffice Column Handler
+2026-05-15 10:29:53,526 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value= | data=mnmsrvc
+2026-05-15 10:29:53,526 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=AppInit_DLLs | data=
+2026-05-15 10:29:53,526 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DdeSendTimeout | data=0
+2026-05-15 10:29:53,526 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DesktopHeapLogging | data=1
+2026-05-15 10:29:53,526 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DeviceNotSelectedTimeout | data=15
+2026-05-15 10:29:53,526 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DwmInputUsesIoCompletionPort | data=1
+2026-05-15 10:29:53,526 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=EnableDwmInputProcessing | data=7
+2026-05-15 10:29:53,526 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=GDIProcessHandleQuota | data=10000
+2026-05-15 10:29:53,526 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=IconServiceLib | data=IconCodecService.dll
+2026-05-15 10:29:53,527 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LoadAppInit_DLLs | data=0 | reason=AppInit_DLLs loaded globally
+2026-05-15 10:29:53,527 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=NaturalInputHandler | data=Ninput.dll
+2026-05-15 10:29:53,527 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=RapidHpdTimeoutMs | data=3000
+2026-05-15 10:29:53,527 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=ShutdownWarningDialogTimeout | data=4294967295
+2026-05-15 10:29:53,527 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=Spooler | data=yes
+2026-05-15 10:29:53,527 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=TransmissionRetryTimeout | data=90
+2026-05-15 10:29:53,527 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERNestedWindowLimit | data=50
+2026-05-15 10:29:53,527 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERPostMessageLimit | data=10000
+2026-05-15 10:29:53,527 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERProcessHandleQuota | data=10000
+2026-05-15 10:29:53,527 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=Win32kLastWriteTime | data=1DCE29B22323E2B
+2026-05-15 10:29:53,527 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakTrackingAllocatorMode | data=0
+2026-05-15 10:29:53,528 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=PoolLeakedState | data=0
+2026-05-15 10:29:53,528 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag0 | data=0
+2026-05-15 10:29:53,528 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag1 | data=0
+2026-05-15 10:29:53,528 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag2 | data=0
+2026-05-15 10:29:53,528 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag3 | data=0
+2026-05-15 10:29:53,528 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag4 | data=0
+2026-05-15 10:29:53,528 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag5 | data=0
+2026-05-15 10:29:53,528 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag6 | data=0
+2026-05-15 10:29:53,528 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag7 | data=0
+2026-05-15 10:29:53,528 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value= | data=mnmsrvc
+2026-05-15 10:29:53,528 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=AppInit_DLLs | data=
+2026-05-15 10:29:53,528 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DdeSendTimeout | data=0
+2026-05-15 10:29:53,529 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DesktopHeapLogging | data=1
+2026-05-15 10:29:53,529 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DeviceNotSelectedTimeout | data=15
+2026-05-15 10:29:53,529 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DwmInputUsesIoCompletionPort | data=1
+2026-05-15 10:29:53,529 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=EnableDwmInputProcessing | data=7
+2026-05-15 10:29:53,529 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=GDIProcessHandleQuota | data=10000
+2026-05-15 10:29:53,529 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=IconServiceLib | data=IconCodecService.dll
+2026-05-15 10:29:53,529 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=LoadAppInit_DLLs | data=0 | reason=AppInit_DLLs loaded globally
+2026-05-15 10:29:53,529 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=NaturalInputHandler | data=Ninput.dll
+2026-05-15 10:29:53,529 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=RapidHpdTimeoutMs | data=3000
+2026-05-15 10:29:53,529 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=ShutdownWarningDialogTimeout | data=4294967295
+2026-05-15 10:29:53,529 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=Spooler | data=yes
+2026-05-15 10:29:53,529 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=TransmissionRetryTimeout | data=90
+2026-05-15 10:29:53,529 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERNestedWindowLimit | data=50
+2026-05-15 10:29:53,529 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERPostMessageLimit | data=10000
+2026-05-15 10:29:53,530 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERProcessHandleQuota | data=10000
+2026-05-15 10:29:53,530 [INFO] Autorun scan complete. 82 entries found (6 suspicious).
+2026-05-15 10:29:53,535 [INFO] Pattern scan complete. 0 / 17 patterns triggered.
+2026-05-15 10:29:53,552 [INFO] Scan report -> C:\Users\SND\Downloads\registry_monitor\logs\registry_report.html
+2026-05-15 10:30:22,657 [INFO] Loaded 17 keys from config.
+2026-05-15 10:30:22,681 [INFO] Monitoring 17 keys. Poll interval: 10s. Press Ctrl+C to stop.
+2026-05-15 10:30:22,681 [INFO] Poll cycle 1 of 5 ...
+2026-05-15 10:30:22,683 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:30:32,684 [INFO] Poll cycle 2 of 5 ...
+2026-05-15 10:30:32,686 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:30:42,686 [INFO] Poll cycle 3 of 5 ...
+2026-05-15 10:30:42,689 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:30:52,691 [INFO] Poll cycle 4 of 5 ...
+2026-05-15 10:30:52,697 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:31:02,697 [INFO] Poll cycle 5 of 5 ...
+2026-05-15 10:31:02,699 [INFO] Completed 5 cycles. Stopping.
+2026-05-15 10:32:25,854 [INFO] Loaded 17 keys from config.
+2026-05-15 10:32:25,854 [INFO] Monitoring 17 keys. Poll interval: 10s. Press Ctrl+C to stop.
+2026-05-15 10:32:25,855 [INFO] Poll cycle 1 of 5 ...
+2026-05-15 10:32:25,856 [WARNING] [HIGH] DELETED | key=HKCU\Software\Microsoft\Windows\CurrentVersion\Run | value=TestMalware | old=C:\Users\SND\AppData\Local\Temp\fake_malware.exe | new=None
+2026-05-15 10:32:25,856 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 10:32:25,856 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:32:35,857 [INFO] Poll cycle 2 of 5 ...
+2026-05-15 10:32:35,860 [WARNING] [HIGH] ADDED | key=HKCU\Software\Microsoft\Windows\CurrentVersion\Run | value=TestMalware | old=None | new=C:\Users\SND\AppData\Local\Temp\fake_malware.exe
+2026-05-15 10:32:35,861 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:32:45,862 [INFO] Poll cycle 3 of 5 ...
+2026-05-15 10:32:45,868 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:32:55,869 [INFO] Poll cycle 4 of 5 ...
+2026-05-15 10:32:55,873 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:33:05,875 [INFO] Poll cycle 5 of 5 ...
+2026-05-15 10:33:05,880 [INFO] Completed 5 cycles. Stopping.
+2026-05-15 10:50:06,248 [INFO] Loaded 17 keys from config.
+2026-05-15 10:50:06,252 [INFO] Baseline saved -> C:\Users\SND\Downloads\registry_monitor\baseline.json (17 keys).
+2026-05-15 10:50:06,252 [INFO] Baseline captured for 17 keys.
+2026-05-15 10:50:15,086 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=OneDrive | data="C:\Users\SND\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background | reason=executable in writable/temp directory
+2026-05-15 10:50:15,086 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=Microsoft Edge Update | data="C:\Users\SND\AppData\Local\Microsoft\EdgeUpdate\1.3.233.3\MicrosoftEdgeUpdateCore.exe" | reason=executable in writable/temp directory
+2026-05-15 10:50:15,087 [INFO] [AUTORUN] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=MySQL Notifier | data=C:\Program Files (x86)\MySQL\MySQL Notifier 1.1\MySqlNotifier.exe
+2026-05-15 10:50:15,087 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=Teams | data="C:\Users\SND\AppData\Local\Microsoft\WindowsApps\MSTeams_8wekyb3d8bbwe\ms-teams.exe" msteams:system-initiated | reason=executable in writable/temp directory
+2026-05-15 10:50:15,087 [INFO] [AUTORUN] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=MicrosoftEdgeAutoLaunch_2081F21382983486A661595D57EB0CF7 | data="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --no-startup-window --win-session-start
+2026-05-15 10:50:15,087 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run | value=SecurityHealth | data=%windir%\system32\SecurityHealthSystray.exe
+2026-05-15 10:50:15,087 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run | value=WavesSvc | data="C:\WINDOWS\System32\DriverStore\FileRepository\wavesapo11de.inf_amd64_c6cd4cf632788a8e\WavesSvc64.exe" -Jack
+2026-05-15 10:50:15,087 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon | value=Shell | data=explorer.exe
+2026-05-15 10:50:15,088 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon | value=Userinit | data=C:\WINDOWS\system32\userinit.exe,
+2026-05-15 10:50:15,088 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={08165EA0-E946-11CF-9C87-00AA005127ED} | data=WebCheckWebCrawler
+2026-05-15 10:50:15,088 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={09A47860-11B0-4DA5-AFA5-26D86198A780} | data=EPP
+2026-05-15 10:50:15,088 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={0F8604A5-4ECE-4DE1-BA7D-CF10F8AA4F48} | data=Contacts folder
+2026-05-15 10:50:15,088 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={13D3C4B8-B179-4ebb-BF62-F704173E7448} | data=Windows Contact Preview Handler
+2026-05-15 10:50:15,088 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={16C2C29D-0E5F-45f3-A445-03E03F587B7D} | data=group_wab_auto_file
+2026-05-15 10:50:15,089 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={4F58F63F-244B-4c07-B29F-210BE59BE9B4} | data=.group shell extension handler
+2026-05-15 10:50:15,089 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={60254CA5-953B-11CF-8C96-00AA00B8708C} | data=Shell extensions for Windows Script Host
+2026-05-15 10:50:15,089 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={7D559C10-9FE9-11d0-93F7-00AA0059CE02} | data=Code Download Agent
+2026-05-15 10:50:15,089 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={7FC0B86E-5FA7-11d1-BC7C-00C04FD929DB} | data=WebCheck SyncMgr Handler
+2026-05-15 10:50:15,089 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={8082C5E6-4C27-48ec-A809-B8E1122E8F97} | data=.contact shell extension handler
+2026-05-15 10:50:15,089 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={92dbad9f-5025-49b0-9078-2d78f935e341} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:50:15,090 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={ABBE31D0-6DAE-11D0-BECA-00C04FD940BE} | data=Subscription Mgr
+2026-05-15 10:50:15,090 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={b9815375-5d7f-4ce2-9245-c9d4da436930} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:50:15,090 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={BFD468D2-D0A0-4bdc-878C-E69C2F5B435D} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:50:15,090 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={CF67796C-F57F-45F8-92FB-AD698826C602} | data=contact_wab_auto_file
+2026-05-15 10:50:15,090 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={E6FB5E20-DE35-11CF-9C87-00AA005127ED} | data=WebCheck
+2026-05-15 10:50:15,090 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={F5175861-2688-11d0-9C5E-00AA00A45957} | data=Subscription Folder
+2026-05-15 10:50:15,090 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={f8b8412b-dea3-4130-b36c-5e8be73106ac} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:50:15,090 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={289AF617-1CC3-42A6-926C-E6A863F0E3BA} | data=DLNA Namespace Extension
+2026-05-15 10:50:15,091 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={B41DB860-8EE4-11D2-9906-E49FADC173CA} | data=WinRAR shell extension
+2026-05-15 10:50:15,091 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={B41DB860-64E4-11D2-9906-E49FADC173CA} | data=WinRAR shell extension
+2026-05-15 10:50:15,091 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={087B3AE3-E237-4467-B8DB-5A38AB959AC9} | data=LibreOffice Infotip Handler
+2026-05-15 10:50:15,091 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={3B092F0C-7696-40E3-A80F-68D74DA84210} | data=LibreOffice Thumbnail Viewer
+2026-05-15 10:50:15,091 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={63542C48-9552-494A-84F7-73AA6A7C99C1} | data=LibreOffice Property Sheet Handler
+2026-05-15 10:50:15,091 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={AE424E85-F6DF-4910-A6A9-438797986431} | data=LibreOffice Property Handler
+2026-05-15 10:50:15,091 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={C52AF81D-F7A0-4AAB-8E87-F80A60CCD396} | data=LibreOffice Column Handler
+2026-05-15 10:50:15,092 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value= | data=mnmsrvc
+2026-05-15 10:50:15,092 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=AppInit_DLLs | data=
+2026-05-15 10:50:15,092 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DdeSendTimeout | data=0
+2026-05-15 10:50:15,092 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DesktopHeapLogging | data=1
+2026-05-15 10:50:15,093 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DeviceNotSelectedTimeout | data=15
+2026-05-15 10:50:15,093 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DwmInputUsesIoCompletionPort | data=1
+2026-05-15 10:50:15,093 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=EnableDwmInputProcessing | data=7
+2026-05-15 10:50:15,093 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=GDIProcessHandleQuota | data=10000
+2026-05-15 10:50:15,093 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=IconServiceLib | data=IconCodecService.dll
+2026-05-15 10:50:15,094 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LoadAppInit_DLLs | data=0 | reason=AppInit_DLLs loaded globally
+2026-05-15 10:50:15,094 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=NaturalInputHandler | data=Ninput.dll
+2026-05-15 10:50:15,094 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=RapidHpdTimeoutMs | data=3000
+2026-05-15 10:50:15,094 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=ShutdownWarningDialogTimeout | data=4294967295
+2026-05-15 10:50:15,094 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=Spooler | data=yes
+2026-05-15 10:50:15,095 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=TransmissionRetryTimeout | data=90
+2026-05-15 10:50:15,095 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERNestedWindowLimit | data=50
+2026-05-15 10:50:15,095 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERPostMessageLimit | data=10000
+2026-05-15 10:50:15,095 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERProcessHandleQuota | data=10000
+2026-05-15 10:50:15,095 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=Win32kLastWriteTime | data=1DCE29B22323E2B
+2026-05-15 10:50:15,096 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakTrackingAllocatorMode | data=0
+2026-05-15 10:50:15,096 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=PoolLeakedState | data=0
+2026-05-15 10:50:15,096 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag0 | data=0
+2026-05-15 10:50:15,096 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag1 | data=0
+2026-05-15 10:50:15,096 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag2 | data=0
+2026-05-15 10:50:15,096 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag3 | data=0
+2026-05-15 10:50:15,096 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag4 | data=0
+2026-05-15 10:50:15,096 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag5 | data=0
+2026-05-15 10:50:15,096 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag6 | data=0
+2026-05-15 10:50:15,096 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag7 | data=0
+2026-05-15 10:50:15,097 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value= | data=mnmsrvc
+2026-05-15 10:50:15,097 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=AppInit_DLLs | data=
+2026-05-15 10:50:15,097 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DdeSendTimeout | data=0
+2026-05-15 10:50:15,097 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DesktopHeapLogging | data=1
+2026-05-15 10:50:15,097 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DeviceNotSelectedTimeout | data=15
+2026-05-15 10:50:15,097 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DwmInputUsesIoCompletionPort | data=1
+2026-05-15 10:50:15,097 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=EnableDwmInputProcessing | data=7
+2026-05-15 10:50:15,097 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=GDIProcessHandleQuota | data=10000
+2026-05-15 10:50:15,097 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=IconServiceLib | data=IconCodecService.dll
+2026-05-15 10:50:15,097 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=LoadAppInit_DLLs | data=0 | reason=AppInit_DLLs loaded globally
+2026-05-15 10:50:15,098 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=NaturalInputHandler | data=Ninput.dll
+2026-05-15 10:50:15,098 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=RapidHpdTimeoutMs | data=3000
+2026-05-15 10:50:15,098 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=ShutdownWarningDialogTimeout | data=4294967295
+2026-05-15 10:50:15,098 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=Spooler | data=yes
+2026-05-15 10:50:15,098 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=TransmissionRetryTimeout | data=90
+2026-05-15 10:50:15,098 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERNestedWindowLimit | data=50
+2026-05-15 10:50:15,098 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERPostMessageLimit | data=10000
+2026-05-15 10:50:15,098 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERProcessHandleQuota | data=10000
+2026-05-15 10:50:15,098 [INFO] Autorun scan complete. 82 entries found (5 suspicious).
+2026-05-15 10:50:15,105 [INFO] Pattern scan complete. 0 / 17 patterns triggered.
+2026-05-15 10:50:15,124 [INFO] Scan report -> C:\Users\SND\Downloads\registry_monitor\logs\registry_report.html
+2026-05-15 10:50:57,676 [INFO] Loaded 17 keys from config.
+2026-05-15 10:50:57,707 [INFO] Monitoring 17 keys. Poll interval: 10s. Press Ctrl+C to stop.
+2026-05-15 10:50:57,707 [INFO] Poll cycle 1 of 5 ...
+2026-05-15 10:50:57,708 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:51:07,709 [INFO] Poll cycle 2 of 5 ...
+2026-05-15 10:51:07,715 [WARNING] [HIGH] ADDED | key=HKCU\Software\Microsoft\Windows\CurrentVersion\Run | value=TestMalware | old=None | new=C:\Users\SND\AppData\Local\Temp\fake_malware.exe
+2026-05-15 10:51:07,716 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 10:51:07,716 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:51:17,717 [INFO] Poll cycle 3 of 5 ...
+2026-05-15 10:51:17,721 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 10:51:17,722 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:51:27,723 [INFO] Poll cycle 4 of 5 ...
+2026-05-15 10:51:27,727 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 10:51:27,728 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:51:37,728 [INFO] Poll cycle 5 of 5 ...
+2026-05-15 10:51:37,730 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 10:51:37,730 [INFO] Completed 5 cycles. Stopping.
+2026-05-15 10:57:38,288 [INFO] Loaded 17 keys from config.
+2026-05-15 10:57:38,292 [INFO] Baseline saved -> C:\Users\SND\Downloads\registry_monitor\baseline.json (17 keys).
+2026-05-15 10:57:38,292 [INFO] Baseline captured for 17 keys.
+2026-05-15 10:57:49,848 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=OneDrive | data="C:\Users\SND\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background | reason=executable in writable/temp directory
+2026-05-15 10:57:49,848 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=Microsoft Edge Update | data="C:\Users\SND\AppData\Local\Microsoft\EdgeUpdate\1.3.233.3\MicrosoftEdgeUpdateCore.exe" | reason=executable in writable/temp directory
+2026-05-15 10:57:49,849 [INFO] [AUTORUN] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=MySQL Notifier | data=C:\Program Files (x86)\MySQL\MySQL Notifier 1.1\MySqlNotifier.exe
+2026-05-15 10:57:49,849 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=Teams | data="C:\Users\SND\AppData\Local\Microsoft\WindowsApps\MSTeams_8wekyb3d8bbwe\ms-teams.exe" msteams:system-initiated | reason=executable in writable/temp directory
+2026-05-15 10:57:49,849 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run | value=SecurityHealth | data=%windir%\system32\SecurityHealthSystray.exe
+2026-05-15 10:57:49,849 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run | value=WavesSvc | data="C:\WINDOWS\System32\DriverStore\FileRepository\wavesapo11de.inf_amd64_c6cd4cf632788a8e\WavesSvc64.exe" -Jack
+2026-05-15 10:57:49,849 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon | value=Shell | data=explorer.exe
+2026-05-15 10:57:49,849 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon | value=Userinit | data=C:\WINDOWS\system32\userinit.exe,
+2026-05-15 10:57:49,849 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={08165EA0-E946-11CF-9C87-00AA005127ED} | data=WebCheckWebCrawler
+2026-05-15 10:57:49,849 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={09A47860-11B0-4DA5-AFA5-26D86198A780} | data=EPP
+2026-05-15 10:57:49,849 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={0F8604A5-4ECE-4DE1-BA7D-CF10F8AA4F48} | data=Contacts folder
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={13D3C4B8-B179-4ebb-BF62-F704173E7448} | data=Windows Contact Preview Handler
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={16C2C29D-0E5F-45f3-A445-03E03F587B7D} | data=group_wab_auto_file
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={4F58F63F-244B-4c07-B29F-210BE59BE9B4} | data=.group shell extension handler
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={60254CA5-953B-11CF-8C96-00AA00B8708C} | data=Shell extensions for Windows Script Host
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={7D559C10-9FE9-11d0-93F7-00AA0059CE02} | data=Code Download Agent
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={7FC0B86E-5FA7-11d1-BC7C-00C04FD929DB} | data=WebCheck SyncMgr Handler
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={8082C5E6-4C27-48ec-A809-B8E1122E8F97} | data=.contact shell extension handler
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={92dbad9f-5025-49b0-9078-2d78f935e341} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={ABBE31D0-6DAE-11D0-BECA-00C04FD940BE} | data=Subscription Mgr
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={b9815375-5d7f-4ce2-9245-c9d4da436930} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={BFD468D2-D0A0-4bdc-878C-E69C2F5B435D} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={CF67796C-F57F-45F8-92FB-AD698826C602} | data=contact_wab_auto_file
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={E6FB5E20-DE35-11CF-9C87-00AA005127ED} | data=WebCheck
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={F5175861-2688-11d0-9C5E-00AA00A45957} | data=Subscription Folder
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={f8b8412b-dea3-4130-b36c-5e8be73106ac} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={289AF617-1CC3-42A6-926C-E6A863F0E3BA} | data=DLNA Namespace Extension
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={B41DB860-8EE4-11D2-9906-E49FADC173CA} | data=WinRAR shell extension
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={B41DB860-64E4-11D2-9906-E49FADC173CA} | data=WinRAR shell extension
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={087B3AE3-E237-4467-B8DB-5A38AB959AC9} | data=LibreOffice Infotip Handler
+2026-05-15 10:57:49,850 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={3B092F0C-7696-40E3-A80F-68D74DA84210} | data=LibreOffice Thumbnail Viewer
+2026-05-15 10:57:49,851 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={63542C48-9552-494A-84F7-73AA6A7C99C1} | data=LibreOffice Property Sheet Handler
+2026-05-15 10:57:49,851 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={AE424E85-F6DF-4910-A6A9-438797986431} | data=LibreOffice Property Handler
+2026-05-15 10:57:49,851 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={C52AF81D-F7A0-4AAB-8E87-F80A60CCD396} | data=LibreOffice Column Handler
+2026-05-15 10:57:49,851 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value= | data=mnmsrvc
+2026-05-15 10:57:49,851 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=AppInit_DLLs | data=
+2026-05-15 10:57:49,852 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DdeSendTimeout | data=0
+2026-05-15 10:57:49,852 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DesktopHeapLogging | data=1
+2026-05-15 10:57:49,852 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DeviceNotSelectedTimeout | data=15
+2026-05-15 10:57:49,852 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DwmInputUsesIoCompletionPort | data=1
+2026-05-15 10:57:49,852 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=EnableDwmInputProcessing | data=7
+2026-05-15 10:57:49,852 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=GDIProcessHandleQuota | data=10000
+2026-05-15 10:57:49,853 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=IconServiceLib | data=IconCodecService.dll
+2026-05-15 10:57:49,853 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LoadAppInit_DLLs | data=0 | reason=AppInit_DLLs loaded globally
+2026-05-15 10:57:49,853 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=NaturalInputHandler | data=Ninput.dll
+2026-05-15 10:57:49,853 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=RapidHpdTimeoutMs | data=3000
+2026-05-15 10:57:49,853 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=ShutdownWarningDialogTimeout | data=4294967295
+2026-05-15 10:57:49,853 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=Spooler | data=yes
+2026-05-15 10:57:49,853 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=TransmissionRetryTimeout | data=90
+2026-05-15 10:57:49,853 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERNestedWindowLimit | data=50
+2026-05-15 10:57:49,853 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERPostMessageLimit | data=10000
+2026-05-15 10:57:49,853 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERProcessHandleQuota | data=10000
+2026-05-15 10:57:49,853 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=Win32kLastWriteTime | data=1DCE29B22323E2B
+2026-05-15 10:57:49,853 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakTrackingAllocatorMode | data=0
+2026-05-15 10:57:49,853 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=PoolLeakedState | data=0
+2026-05-15 10:57:49,854 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag0 | data=0
+2026-05-15 10:57:49,854 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag1 | data=0
+2026-05-15 10:57:49,854 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag2 | data=0
+2026-05-15 10:57:49,854 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag3 | data=0
+2026-05-15 10:57:49,854 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag4 | data=0
+2026-05-15 10:57:49,854 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag5 | data=0
+2026-05-15 10:57:49,854 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag6 | data=0
+2026-05-15 10:57:49,855 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag7 | data=0
+2026-05-15 10:57:49,855 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value= | data=mnmsrvc
+2026-05-15 10:57:49,855 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=AppInit_DLLs | data=
+2026-05-15 10:57:49,855 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DdeSendTimeout | data=0
+2026-05-15 10:57:49,855 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DesktopHeapLogging | data=1
+2026-05-15 10:57:49,855 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DeviceNotSelectedTimeout | data=15
+2026-05-15 10:57:49,855 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DwmInputUsesIoCompletionPort | data=1
+2026-05-15 10:57:49,855 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=EnableDwmInputProcessing | data=7
+2026-05-15 10:57:49,855 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=GDIProcessHandleQuota | data=10000
+2026-05-15 10:57:49,856 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=IconServiceLib | data=IconCodecService.dll
+2026-05-15 10:57:49,856 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=LoadAppInit_DLLs | data=0 | reason=AppInit_DLLs loaded globally
+2026-05-15 10:57:49,856 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=NaturalInputHandler | data=Ninput.dll
+2026-05-15 10:57:49,856 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=RapidHpdTimeoutMs | data=3000
+2026-05-15 10:57:49,856 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=ShutdownWarningDialogTimeout | data=4294967295
+2026-05-15 10:57:49,856 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=Spooler | data=yes
+2026-05-15 10:57:49,856 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=TransmissionRetryTimeout | data=90
+2026-05-15 10:57:49,856 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERNestedWindowLimit | data=50
+2026-05-15 10:57:49,856 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERPostMessageLimit | data=10000
+2026-05-15 10:57:49,857 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERProcessHandleQuota | data=10000
+2026-05-15 10:57:49,857 [INFO] Autorun scan complete. 81 entries found (5 suspicious).
+2026-05-15 10:57:49,861 [INFO] Pattern scan complete. 0 / 17 patterns triggered.
+2026-05-15 10:57:49,878 [INFO] Scan report -> C:\Users\SND\Downloads\registry_monitor\logs\registry_report.html
+2026-05-15 10:58:35,351 [INFO] Loaded 17 keys from config.
+2026-05-15 10:58:35,380 [INFO] Monitoring 17 keys. Poll interval: 10s. Press Ctrl+C to stop.
+2026-05-15 10:58:35,380 [INFO] Poll cycle 1 of 5 ...
+2026-05-15 10:58:35,381 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:58:45,382 [INFO] Poll cycle 2 of 5 ...
+2026-05-15 10:58:45,383 [WARNING] [HIGH] ADDED | key=HKCU\Software\Microsoft\Windows\CurrentVersion\Run | value=TestMalware | old=None | new=C:\Users\SND\AppData\Local\Temp\fake_malware.exe
+2026-05-15 10:58:45,383 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 10:58:45,384 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:58:55,384 [INFO] Poll cycle 3 of 5 ...
+2026-05-15 10:58:55,386 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 10:58:55,386 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:59:05,387 [INFO] Poll cycle 4 of 5 ...
+2026-05-15 10:59:05,389 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 10:59:05,389 [INFO] Sleeping 10s before next poll ...
+2026-05-15 10:59:15,390 [INFO] Poll cycle 5 of 5 ...
+2026-05-15 10:59:15,391 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 10:59:15,392 [INFO] Completed 5 cycles. Stopping.
+2026-05-15 11:21:25,601 [INFO] Loaded 17 keys from config.
+2026-05-15 11:21:25,604 [INFO] Baseline saved -> C:\Users\SND\Downloads\registry_monitor\baseline.json (17 keys).
+2026-05-15 11:21:25,604 [INFO] Baseline captured for 17 keys.
+2026-05-15 11:21:38,408 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=OneDrive | data="C:\Users\SND\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background | reason=executable in writable/temp directory
+2026-05-15 11:21:38,408 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=Microsoft Edge Update | data="C:\Users\SND\AppData\Local\Microsoft\EdgeUpdate\1.3.233.3\MicrosoftEdgeUpdateCore.exe" | reason=executable in writable/temp directory
+2026-05-15 11:21:38,408 [INFO] [AUTORUN] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=MySQL Notifier | data=C:\Program Files (x86)\MySQL\MySQL Notifier 1.1\MySqlNotifier.exe
+2026-05-15 11:21:38,408 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=Teams | data="C:\Users\SND\AppData\Local\Microsoft\WindowsApps\MSTeams_8wekyb3d8bbwe\ms-teams.exe" msteams:system-initiated | reason=executable in writable/temp directory
+2026-05-15 11:21:38,408 [INFO] [AUTORUN] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=MicrosoftEdgeAutoLaunch_2081F21382983486A661595D57EB0CF7 | data="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --no-startup-window --win-session-start
+2026-05-15 11:21:38,408 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run | value=SecurityHealth | data=%windir%\system32\SecurityHealthSystray.exe
+2026-05-15 11:21:38,408 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run | value=WavesSvc | data="C:\WINDOWS\System32\DriverStore\FileRepository\wavesapo11de.inf_amd64_c6cd4cf632788a8e\WavesSvc64.exe" -Jack
+2026-05-15 11:21:38,409 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon | value=Shell | data=explorer.exe
+2026-05-15 11:21:38,409 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon | value=Userinit | data=C:\WINDOWS\system32\userinit.exe,
+2026-05-15 11:21:38,409 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={08165EA0-E946-11CF-9C87-00AA005127ED} | data=WebCheckWebCrawler
+2026-05-15 11:21:38,409 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={09A47860-11B0-4DA5-AFA5-26D86198A780} | data=EPP
+2026-05-15 11:21:38,409 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={0F8604A5-4ECE-4DE1-BA7D-CF10F8AA4F48} | data=Contacts folder
+2026-05-15 11:21:38,409 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={13D3C4B8-B179-4ebb-BF62-F704173E7448} | data=Windows Contact Preview Handler
+2026-05-15 11:21:38,409 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={16C2C29D-0E5F-45f3-A445-03E03F587B7D} | data=group_wab_auto_file
+2026-05-15 11:21:38,410 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={4F58F63F-244B-4c07-B29F-210BE59BE9B4} | data=.group shell extension handler
+2026-05-15 11:21:38,410 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={60254CA5-953B-11CF-8C96-00AA00B8708C} | data=Shell extensions for Windows Script Host
+2026-05-15 11:21:38,410 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={7D559C10-9FE9-11d0-93F7-00AA0059CE02} | data=Code Download Agent
+2026-05-15 11:21:38,410 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={7FC0B86E-5FA7-11d1-BC7C-00C04FD929DB} | data=WebCheck SyncMgr Handler
+2026-05-15 11:21:38,410 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={8082C5E6-4C27-48ec-A809-B8E1122E8F97} | data=.contact shell extension handler
+2026-05-15 11:21:38,410 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={92dbad9f-5025-49b0-9078-2d78f935e341} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 11:21:38,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={ABBE31D0-6DAE-11D0-BECA-00C04FD940BE} | data=Subscription Mgr
+2026-05-15 11:21:38,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={b9815375-5d7f-4ce2-9245-c9d4da436930} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 11:21:38,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={BFD468D2-D0A0-4bdc-878C-E69C2F5B435D} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 11:21:38,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={CF67796C-F57F-45F8-92FB-AD698826C602} | data=contact_wab_auto_file
+2026-05-15 11:21:38,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={E6FB5E20-DE35-11CF-9C87-00AA005127ED} | data=WebCheck
+2026-05-15 11:21:38,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={F5175861-2688-11d0-9C5E-00AA00A45957} | data=Subscription Folder
+2026-05-15 11:21:38,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={f8b8412b-dea3-4130-b36c-5e8be73106ac} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 11:21:38,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={289AF617-1CC3-42A6-926C-E6A863F0E3BA} | data=DLNA Namespace Extension
+2026-05-15 11:21:38,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={B41DB860-8EE4-11D2-9906-E49FADC173CA} | data=WinRAR shell extension
+2026-05-15 11:21:38,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={B41DB860-64E4-11D2-9906-E49FADC173CA} | data=WinRAR shell extension
+2026-05-15 11:21:38,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={087B3AE3-E237-4467-B8DB-5A38AB959AC9} | data=LibreOffice Infotip Handler
+2026-05-15 11:21:38,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={3B092F0C-7696-40E3-A80F-68D74DA84210} | data=LibreOffice Thumbnail Viewer
+2026-05-15 11:21:38,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={63542C48-9552-494A-84F7-73AA6A7C99C1} | data=LibreOffice Property Sheet Handler
+2026-05-15 11:21:38,412 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={AE424E85-F6DF-4910-A6A9-438797986431} | data=LibreOffice Property Handler
+2026-05-15 11:21:38,412 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={C52AF81D-F7A0-4AAB-8E87-F80A60CCD396} | data=LibreOffice Column Handler
+2026-05-15 11:21:38,412 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value= | data=mnmsrvc
+2026-05-15 11:21:38,412 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=AppInit_DLLs | data=
+2026-05-15 11:21:38,412 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DdeSendTimeout | data=0
+2026-05-15 11:21:38,412 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DesktopHeapLogging | data=1
+2026-05-15 11:21:38,412 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DeviceNotSelectedTimeout | data=15
+2026-05-15 11:21:38,412 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DwmInputUsesIoCompletionPort | data=1
+2026-05-15 11:21:38,412 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=EnableDwmInputProcessing | data=7
+2026-05-15 11:21:38,412 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=GDIProcessHandleQuota | data=10000
+2026-05-15 11:21:38,413 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=IconServiceLib | data=IconCodecService.dll
+2026-05-15 11:21:38,413 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LoadAppInit_DLLs | data=0 | reason=AppInit_DLLs loaded globally
+2026-05-15 11:21:38,413 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=NaturalInputHandler | data=Ninput.dll
+2026-05-15 11:21:38,413 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=RapidHpdTimeoutMs | data=3000
+2026-05-15 11:21:38,413 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=ShutdownWarningDialogTimeout | data=4294967295
+2026-05-15 11:21:38,413 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=Spooler | data=yes
+2026-05-15 11:21:38,413 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=TransmissionRetryTimeout | data=90
+2026-05-15 11:21:38,413 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERNestedWindowLimit | data=50
+2026-05-15 11:21:38,413 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERPostMessageLimit | data=10000
+2026-05-15 11:21:38,413 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERProcessHandleQuota | data=10000
+2026-05-15 11:21:38,413 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=Win32kLastWriteTime | data=1DCE29B22323E2B
+2026-05-15 11:21:38,413 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakTrackingAllocatorMode | data=0
+2026-05-15 11:21:38,413 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=PoolLeakedState | data=0
+2026-05-15 11:21:38,414 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag0 | data=0
+2026-05-15 11:21:38,414 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag1 | data=0
+2026-05-15 11:21:38,414 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag2 | data=0
+2026-05-15 11:21:38,414 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag3 | data=0
+2026-05-15 11:21:38,414 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag4 | data=0
+2026-05-15 11:21:38,414 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag5 | data=0
+2026-05-15 11:21:38,414 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag6 | data=0
+2026-05-15 11:21:38,414 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag7 | data=0
+2026-05-15 11:21:38,414 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value= | data=mnmsrvc
+2026-05-15 11:21:38,414 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=AppInit_DLLs | data=
+2026-05-15 11:21:38,414 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DdeSendTimeout | data=0
+2026-05-15 11:21:38,414 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DesktopHeapLogging | data=1
+2026-05-15 11:21:38,414 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DeviceNotSelectedTimeout | data=15
+2026-05-15 11:21:38,414 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DwmInputUsesIoCompletionPort | data=1
+2026-05-15 11:21:38,414 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=EnableDwmInputProcessing | data=7
+2026-05-15 11:21:38,414 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=GDIProcessHandleQuota | data=10000
+2026-05-15 11:21:38,415 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=IconServiceLib | data=IconCodecService.dll
+2026-05-15 11:21:38,415 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=LoadAppInit_DLLs | data=0 | reason=AppInit_DLLs loaded globally
+2026-05-15 11:21:38,415 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=NaturalInputHandler | data=Ninput.dll
+2026-05-15 11:21:38,415 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=RapidHpdTimeoutMs | data=3000
+2026-05-15 11:21:38,415 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=ShutdownWarningDialogTimeout | data=4294967295
+2026-05-15 11:21:38,415 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=Spooler | data=yes
+2026-05-15 11:21:38,415 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=TransmissionRetryTimeout | data=90
+2026-05-15 11:21:38,415 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERNestedWindowLimit | data=50
+2026-05-15 11:21:38,415 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERPostMessageLimit | data=10000
+2026-05-15 11:21:38,415 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERProcessHandleQuota | data=10000
+2026-05-15 11:21:38,415 [INFO] Autorun scan complete. 82 entries found (5 suspicious).
+2026-05-15 11:21:38,475 [INFO] Pattern scan complete. 0 / 17 patterns triggered.
+2026-05-15 11:21:38,490 [INFO] Scan report -> C:\Users\SND\Downloads\registry_monitor\logs\registry_report.html
+2026-05-15 11:22:00,602 [INFO] Loaded 17 keys from config.
+2026-05-15 11:22:00,634 [INFO] Monitoring 17 keys. Poll interval: 10s. Press Ctrl+C to stop.
+2026-05-15 11:22:00,634 [INFO] Poll cycle 1 of 5 ...
+2026-05-15 11:22:00,635 [INFO] Sleeping 10s before next poll ...
+2026-05-15 11:22:10,636 [INFO] Poll cycle 2 of 5 ...
+2026-05-15 11:22:10,638 [WARNING] [HIGH] ADDED | key=HKCU\Software\Microsoft\Windows\CurrentVersion\Run | value=TestMalware | old=None | new=C:\Users\SND\AppData\Local\Temp\fake_malware.exe
+2026-05-15 11:22:10,638 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 11:22:10,639 [INFO] Sleeping 10s before next poll ...
+2026-05-15 11:22:20,639 [INFO] Poll cycle 3 of 5 ...
+2026-05-15 11:22:20,644 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 11:22:20,645 [INFO] Sleeping 10s before next poll ...
+2026-05-15 11:22:30,646 [INFO] Poll cycle 4 of 5 ...
+2026-05-15 11:22:30,648 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 11:22:30,648 [INFO] Sleeping 10s before next poll ...
+2026-05-15 11:22:40,650 [INFO] Poll cycle 5 of 5 ...
+2026-05-15 11:22:40,655 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 11:22:40,655 [INFO] Completed 5 cycles. Stopping.
+2026-05-15 11:24:54,564 [INFO] Loaded 17 keys from config.
+2026-05-15 11:24:54,567 [INFO] Baseline saved -> C:\Users\SND\Downloads\registry_monitor\baseline.json (17 keys).
+2026-05-15 11:24:54,567 [INFO] Baseline captured for 17 keys.
+2026-05-15 11:25:00,403 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=OneDrive | data="C:\Users\SND\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background | reason=executable in writable/temp directory
+2026-05-15 11:25:00,403 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=Microsoft Edge Update | data="C:\Users\SND\AppData\Local\Microsoft\EdgeUpdate\1.3.233.3\MicrosoftEdgeUpdateCore.exe" | reason=executable in writable/temp directory
+2026-05-15 11:25:00,403 [INFO] [AUTORUN] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=MySQL Notifier | data=C:\Program Files (x86)\MySQL\MySQL Notifier 1.1\MySqlNotifier.exe
+2026-05-15 11:25:00,403 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=Teams | data="C:\Users\SND\AppData\Local\Microsoft\WindowsApps\MSTeams_8wekyb3d8bbwe\ms-teams.exe" msteams:system-initiated | reason=executable in writable/temp directory
+2026-05-15 11:25:00,403 [INFO] [AUTORUN] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=MicrosoftEdgeAutoLaunch_2081F21382983486A661595D57EB0CF7 | data="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --no-startup-window --win-session-start
+2026-05-15 11:25:00,403 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run | value=SecurityHealth | data=%windir%\system32\SecurityHealthSystray.exe
+2026-05-15 11:25:00,403 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run | value=WavesSvc | data="C:\WINDOWS\System32\DriverStore\FileRepository\wavesapo11de.inf_amd64_c6cd4cf632788a8e\WavesSvc64.exe" -Jack
+2026-05-15 11:25:00,404 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon | value=Shell | data=explorer.exe
+2026-05-15 11:25:00,404 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon | value=Userinit | data=C:\WINDOWS\system32\userinit.exe,
+2026-05-15 11:25:00,404 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={08165EA0-E946-11CF-9C87-00AA005127ED} | data=WebCheckWebCrawler
+2026-05-15 11:25:00,405 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={09A47860-11B0-4DA5-AFA5-26D86198A780} | data=EPP
+2026-05-15 11:25:00,405 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={0F8604A5-4ECE-4DE1-BA7D-CF10F8AA4F48} | data=Contacts folder
+2026-05-15 11:25:00,405 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={13D3C4B8-B179-4ebb-BF62-F704173E7448} | data=Windows Contact Preview Handler
+2026-05-15 11:25:00,405 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={16C2C29D-0E5F-45f3-A445-03E03F587B7D} | data=group_wab_auto_file
+2026-05-15 11:25:00,405 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={4F58F63F-244B-4c07-B29F-210BE59BE9B4} | data=.group shell extension handler
+2026-05-15 11:25:00,405 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={60254CA5-953B-11CF-8C96-00AA00B8708C} | data=Shell extensions for Windows Script Host
+2026-05-15 11:25:00,405 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={7D559C10-9FE9-11d0-93F7-00AA0059CE02} | data=Code Download Agent
+2026-05-15 11:25:00,405 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={7FC0B86E-5FA7-11d1-BC7C-00C04FD929DB} | data=WebCheck SyncMgr Handler
+2026-05-15 11:25:00,405 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={8082C5E6-4C27-48ec-A809-B8E1122E8F97} | data=.contact shell extension handler
+2026-05-15 11:25:00,406 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={92dbad9f-5025-49b0-9078-2d78f935e341} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 11:25:00,406 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={ABBE31D0-6DAE-11D0-BECA-00C04FD940BE} | data=Subscription Mgr
+2026-05-15 11:25:00,406 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={b9815375-5d7f-4ce2-9245-c9d4da436930} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 11:25:00,406 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={BFD468D2-D0A0-4bdc-878C-E69C2F5B435D} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 11:25:00,406 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={CF67796C-F57F-45F8-92FB-AD698826C602} | data=contact_wab_auto_file
+2026-05-15 11:25:00,406 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={E6FB5E20-DE35-11CF-9C87-00AA005127ED} | data=WebCheck
+2026-05-15 11:25:00,406 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={F5175861-2688-11d0-9C5E-00AA00A45957} | data=Subscription Folder
+2026-05-15 11:25:00,406 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={f8b8412b-dea3-4130-b36c-5e8be73106ac} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 11:25:00,406 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={289AF617-1CC3-42A6-926C-E6A863F0E3BA} | data=DLNA Namespace Extension
+2026-05-15 11:25:00,407 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={B41DB860-8EE4-11D2-9906-E49FADC173CA} | data=WinRAR shell extension
+2026-05-15 11:25:00,407 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={B41DB860-64E4-11D2-9906-E49FADC173CA} | data=WinRAR shell extension
+2026-05-15 11:25:00,407 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={087B3AE3-E237-4467-B8DB-5A38AB959AC9} | data=LibreOffice Infotip Handler
+2026-05-15 11:25:00,407 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={3B092F0C-7696-40E3-A80F-68D74DA84210} | data=LibreOffice Thumbnail Viewer
+2026-05-15 11:25:00,407 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={63542C48-9552-494A-84F7-73AA6A7C99C1} | data=LibreOffice Property Sheet Handler
+2026-05-15 11:25:00,407 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={AE424E85-F6DF-4910-A6A9-438797986431} | data=LibreOffice Property Handler
+2026-05-15 11:25:00,407 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={C52AF81D-F7A0-4AAB-8E87-F80A60CCD396} | data=LibreOffice Column Handler
+2026-05-15 11:25:00,407 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value= | data=mnmsrvc
+2026-05-15 11:25:00,408 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=AppInit_DLLs | data=
+2026-05-15 11:25:00,408 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DdeSendTimeout | data=0
+2026-05-15 11:25:00,408 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DesktopHeapLogging | data=1
+2026-05-15 11:25:00,408 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DeviceNotSelectedTimeout | data=15
+2026-05-15 11:25:00,408 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DwmInputUsesIoCompletionPort | data=1
+2026-05-15 11:25:00,408 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=EnableDwmInputProcessing | data=7
+2026-05-15 11:25:00,408 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=GDIProcessHandleQuota | data=10000
+2026-05-15 11:25:00,408 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=IconServiceLib | data=IconCodecService.dll
+2026-05-15 11:25:00,408 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LoadAppInit_DLLs | data=0 | reason=AppInit_DLLs loaded globally
+2026-05-15 11:25:00,409 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=NaturalInputHandler | data=Ninput.dll
+2026-05-15 11:25:00,409 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=RapidHpdTimeoutMs | data=3000
+2026-05-15 11:25:00,409 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=ShutdownWarningDialogTimeout | data=4294967295
+2026-05-15 11:25:00,409 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=Spooler | data=yes
+2026-05-15 11:25:00,409 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=TransmissionRetryTimeout | data=90
+2026-05-15 11:25:00,409 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERNestedWindowLimit | data=50
+2026-05-15 11:25:00,409 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERPostMessageLimit | data=10000
+2026-05-15 11:25:00,409 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERProcessHandleQuota | data=10000
+2026-05-15 11:25:00,409 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=Win32kLastWriteTime | data=1DCE29B22323E2B
+2026-05-15 11:25:00,410 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakTrackingAllocatorMode | data=0
+2026-05-15 11:25:00,410 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=PoolLeakedState | data=0
+2026-05-15 11:25:00,410 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag0 | data=0
+2026-05-15 11:25:00,410 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag1 | data=0
+2026-05-15 11:25:00,410 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag2 | data=0
+2026-05-15 11:25:00,410 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag3 | data=0
+2026-05-15 11:25:00,410 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag4 | data=0
+2026-05-15 11:25:00,410 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag5 | data=0
+2026-05-15 11:25:00,410 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag6 | data=0
+2026-05-15 11:25:00,410 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag7 | data=0
+2026-05-15 11:25:00,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value= | data=mnmsrvc
+2026-05-15 11:25:00,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=AppInit_DLLs | data=
+2026-05-15 11:25:00,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DdeSendTimeout | data=0
+2026-05-15 11:25:00,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DesktopHeapLogging | data=1
+2026-05-15 11:25:00,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DeviceNotSelectedTimeout | data=15
+2026-05-15 11:25:00,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DwmInputUsesIoCompletionPort | data=1
+2026-05-15 11:25:00,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=EnableDwmInputProcessing | data=7
+2026-05-15 11:25:00,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=GDIProcessHandleQuota | data=10000
+2026-05-15 11:25:00,411 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=IconServiceLib | data=IconCodecService.dll
+2026-05-15 11:25:00,411 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=LoadAppInit_DLLs | data=0 | reason=AppInit_DLLs loaded globally
+2026-05-15 11:25:00,412 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=NaturalInputHandler | data=Ninput.dll
+2026-05-15 11:25:00,412 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=RapidHpdTimeoutMs | data=3000
+2026-05-15 11:25:00,412 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=ShutdownWarningDialogTimeout | data=4294967295
+2026-05-15 11:25:00,412 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=Spooler | data=yes
+2026-05-15 11:25:00,412 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=TransmissionRetryTimeout | data=90
+2026-05-15 11:25:00,412 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERNestedWindowLimit | data=50
+2026-05-15 11:25:00,413 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERPostMessageLimit | data=10000
+2026-05-15 11:25:00,413 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERProcessHandleQuota | data=10000
+2026-05-15 11:25:00,413 [INFO] Autorun scan complete. 82 entries found (5 suspicious).
+2026-05-15 11:25:00,418 [INFO] Pattern scan complete. 0 / 17 patterns triggered.
+2026-05-15 11:25:00,433 [INFO] Scan report -> C:\Users\SND\Downloads\registry_monitor\logs\registry_report.html
+2026-05-15 11:25:21,208 [INFO] Loaded 17 keys from config.
+2026-05-15 11:25:21,236 [INFO] Monitoring 17 keys. Poll interval: 10s. Press Ctrl+C to stop.
+2026-05-15 11:25:21,236 [INFO] Poll cycle 1 of 5 ...
+2026-05-15 11:25:21,237 [INFO] Sleeping 10s before next poll ...
+2026-05-15 11:25:38,887 [INFO] Loaded 17 keys from config.
+2026-05-15 11:25:38,890 [INFO] Baseline saved -> C:\Users\SND\Downloads\registry_monitor\baseline.json (17 keys).
+2026-05-15 11:25:38,890 [INFO] Baseline captured for 17 keys.
+2026-05-15 11:25:45,767 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=OneDrive | data="C:\Users\SND\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background | reason=executable in writable/temp directory
+2026-05-15 11:25:45,767 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=Microsoft Edge Update | data="C:\Users\SND\AppData\Local\Microsoft\EdgeUpdate\1.3.233.3\MicrosoftEdgeUpdateCore.exe" | reason=executable in writable/temp directory
+2026-05-15 11:25:45,767 [INFO] [AUTORUN] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=MySQL Notifier | data=C:\Program Files (x86)\MySQL\MySQL Notifier 1.1\MySqlNotifier.exe
+2026-05-15 11:25:45,767 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=Teams | data="C:\Users\SND\AppData\Local\Microsoft\WindowsApps\MSTeams_8wekyb3d8bbwe\ms-teams.exe" msteams:system-initiated | reason=executable in writable/temp directory
+2026-05-15 11:25:45,767 [INFO] [AUTORUN] key=HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run | value=MicrosoftEdgeAutoLaunch_2081F21382983486A661595D57EB0CF7 | data="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --no-startup-window --win-session-start
+2026-05-15 11:25:45,768 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run | value=SecurityHealth | data=%windir%\system32\SecurityHealthSystray.exe
+2026-05-15 11:25:45,768 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run | value=WavesSvc | data="C:\WINDOWS\System32\DriverStore\FileRepository\wavesapo11de.inf_amd64_c6cd4cf632788a8e\WavesSvc64.exe" -Jack
+2026-05-15 11:25:45,768 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon | value=Shell | data=explorer.exe
+2026-05-15 11:25:45,768 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon | value=Userinit | data=C:\WINDOWS\system32\userinit.exe,
+2026-05-15 11:25:45,769 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={08165EA0-E946-11CF-9C87-00AA005127ED} | data=WebCheckWebCrawler
+2026-05-15 11:25:45,769 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={09A47860-11B0-4DA5-AFA5-26D86198A780} | data=EPP
+2026-05-15 11:25:45,769 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={0F8604A5-4ECE-4DE1-BA7D-CF10F8AA4F48} | data=Contacts folder
+2026-05-15 11:25:45,769 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={13D3C4B8-B179-4ebb-BF62-F704173E7448} | data=Windows Contact Preview Handler
+2026-05-15 11:25:45,769 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={16C2C29D-0E5F-45f3-A445-03E03F587B7D} | data=group_wab_auto_file
+2026-05-15 11:25:45,770 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={4F58F63F-244B-4c07-B29F-210BE59BE9B4} | data=.group shell extension handler
+2026-05-15 11:25:45,770 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={60254CA5-953B-11CF-8C96-00AA00B8708C} | data=Shell extensions for Windows Script Host
+2026-05-15 11:25:45,770 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={7D559C10-9FE9-11d0-93F7-00AA0059CE02} | data=Code Download Agent
+2026-05-15 11:25:45,770 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={7FC0B86E-5FA7-11d1-BC7C-00C04FD929DB} | data=WebCheck SyncMgr Handler
+2026-05-15 11:25:45,770 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={8082C5E6-4C27-48ec-A809-B8E1122E8F97} | data=.contact shell extension handler
+2026-05-15 11:25:45,770 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={92dbad9f-5025-49b0-9078-2d78f935e341} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 11:25:45,771 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={ABBE31D0-6DAE-11D0-BECA-00C04FD940BE} | data=Subscription Mgr
+2026-05-15 11:25:45,771 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={b9815375-5d7f-4ce2-9245-c9d4da436930} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 11:25:45,771 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={BFD468D2-D0A0-4bdc-878C-E69C2F5B435D} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 11:25:45,771 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={CF67796C-F57F-45F8-92FB-AD698826C602} | data=contact_wab_auto_file
+2026-05-15 11:25:45,771 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={E6FB5E20-DE35-11CF-9C87-00AA005127ED} | data=WebCheck
+2026-05-15 11:25:45,771 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={F5175861-2688-11d0-9C5E-00AA00A45957} | data=Subscription Folder
+2026-05-15 11:25:45,771 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={f8b8412b-dea3-4130-b36c-5e8be73106ac} | data=Microsoft Windows Mail Html Preview Handler
+2026-05-15 11:25:45,772 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={289AF617-1CC3-42A6-926C-E6A863F0E3BA} | data=DLNA Namespace Extension
+2026-05-15 11:25:45,772 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={B41DB860-8EE4-11D2-9906-E49FADC173CA} | data=WinRAR shell extension
+2026-05-15 11:25:45,772 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={B41DB860-64E4-11D2-9906-E49FADC173CA} | data=WinRAR shell extension
+2026-05-15 11:25:45,772 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={087B3AE3-E237-4467-B8DB-5A38AB959AC9} | data=LibreOffice Infotip Handler
+2026-05-15 11:25:45,772 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={3B092F0C-7696-40E3-A80F-68D74DA84210} | data=LibreOffice Thumbnail Viewer
+2026-05-15 11:25:45,772 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={63542C48-9552-494A-84F7-73AA6A7C99C1} | data=LibreOffice Property Sheet Handler
+2026-05-15 11:25:45,773 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={AE424E85-F6DF-4910-A6A9-438797986431} | data=LibreOffice Property Handler
+2026-05-15 11:25:45,773 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved | value={C52AF81D-F7A0-4AAB-8E87-F80A60CCD396} | data=LibreOffice Column Handler
+2026-05-15 11:25:45,773 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value= | data=mnmsrvc
+2026-05-15 11:25:45,773 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=AppInit_DLLs | data=
+2026-05-15 11:25:45,773 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DdeSendTimeout | data=0
+2026-05-15 11:25:45,773 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DesktopHeapLogging | data=1
+2026-05-15 11:25:45,773 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DeviceNotSelectedTimeout | data=15
+2026-05-15 11:25:45,773 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=DwmInputUsesIoCompletionPort | data=1
+2026-05-15 11:25:45,773 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=EnableDwmInputProcessing | data=7
+2026-05-15 11:25:45,774 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=GDIProcessHandleQuota | data=10000
+2026-05-15 11:25:45,774 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=IconServiceLib | data=IconCodecService.dll
+2026-05-15 11:25:45,774 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LoadAppInit_DLLs | data=0 | reason=AppInit_DLLs loaded globally
+2026-05-15 11:25:45,774 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=NaturalInputHandler | data=Ninput.dll
+2026-05-15 11:25:45,774 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=RapidHpdTimeoutMs | data=3000
+2026-05-15 11:25:45,775 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=ShutdownWarningDialogTimeout | data=4294967295
+2026-05-15 11:25:45,775 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=Spooler | data=yes
+2026-05-15 11:25:45,775 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=TransmissionRetryTimeout | data=90
+2026-05-15 11:25:45,775 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERNestedWindowLimit | data=50
+2026-05-15 11:25:45,775 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERPostMessageLimit | data=10000
+2026-05-15 11:25:45,775 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=USERProcessHandleQuota | data=10000
+2026-05-15 11:25:45,776 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=Win32kLastWriteTime | data=1DCE29B22323E2B
+2026-05-15 11:25:45,776 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakTrackingAllocatorMode | data=0
+2026-05-15 11:25:45,776 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=PoolLeakedState | data=0
+2026-05-15 11:25:45,776 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag0 | data=0
+2026-05-15 11:25:45,776 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag1 | data=0
+2026-05-15 11:25:45,776 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag2 | data=0
+2026-05-15 11:25:45,776 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag3 | data=0
+2026-05-15 11:25:45,776 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag4 | data=0
+2026-05-15 11:25:45,777 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag5 | data=0
+2026-05-15 11:25:45,777 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag6 | data=0
+2026-05-15 11:25:45,777 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows | value=LeakedPoolTag7 | data=0
+2026-05-15 11:25:45,777 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value= | data=mnmsrvc
+2026-05-15 11:25:45,777 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=AppInit_DLLs | data=
+2026-05-15 11:25:45,777 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DdeSendTimeout | data=0
+2026-05-15 11:25:45,777 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DesktopHeapLogging | data=1
+2026-05-15 11:25:45,778 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DeviceNotSelectedTimeout | data=15
+2026-05-15 11:25:45,778 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=DwmInputUsesIoCompletionPort | data=1
+2026-05-15 11:25:45,778 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=EnableDwmInputProcessing | data=7
+2026-05-15 11:25:45,778 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=GDIProcessHandleQuota | data=10000
+2026-05-15 11:25:45,778 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=IconServiceLib | data=IconCodecService.dll
+2026-05-15 11:25:45,778 [WARNING] [AUTORUN][SUSPICIOUS] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=LoadAppInit_DLLs | data=0 | reason=AppInit_DLLs loaded globally
+2026-05-15 11:25:45,778 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=NaturalInputHandler | data=Ninput.dll
+2026-05-15 11:25:45,778 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=RapidHpdTimeoutMs | data=3000
+2026-05-15 11:25:45,779 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=ShutdownWarningDialogTimeout | data=4294967295
+2026-05-15 11:25:45,779 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=Spooler | data=yes
+2026-05-15 11:25:45,779 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=TransmissionRetryTimeout | data=90
+2026-05-15 11:25:45,779 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERNestedWindowLimit | data=50
+2026-05-15 11:25:45,779 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERPostMessageLimit | data=10000
+2026-05-15 11:25:45,779 [INFO] [AUTORUN] key=HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | value=USERProcessHandleQuota | data=10000
+2026-05-15 11:25:45,779 [INFO] Autorun scan complete. 82 entries found (5 suspicious).
+2026-05-15 11:25:45,785 [INFO] Pattern scan complete. 0 / 17 patterns triggered.
+2026-05-15 11:25:45,804 [INFO] Scan report -> C:\Users\SND\Downloads\registry_monitor\logs\registry_report.html
+2026-05-15 11:26:05,435 [INFO] Loaded 17 keys from config.
+2026-05-15 11:26:05,458 [INFO] Monitoring 17 keys. Poll interval: 10s. Press Ctrl+C to stop.
+2026-05-15 11:26:05,458 [INFO] Poll cycle 1 of 5 ...
+2026-05-15 11:26:05,460 [INFO] Sleeping 10s before next poll ...
+2026-05-15 11:26:15,461 [INFO] Poll cycle 2 of 5 ...
+2026-05-15 11:26:15,466 [WARNING] [HIGH] ADDED | key=HKCU\Software\Microsoft\Windows\CurrentVersion\Run | value=TestMalware | old=None | new=C:\Users\SND\AppData\Local\Temp\fake_malware.exe
+2026-05-15 11:26:15,467 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 11:26:15,469 [INFO] Sleeping 10s before next poll ...
+2026-05-15 11:26:25,469 [INFO] Poll cycle 3 of 5 ...
+2026-05-15 11:26:25,471 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 11:26:25,472 [INFO] Sleeping 10s before next poll ...
+2026-05-15 11:26:35,472 [INFO] Poll cycle 4 of 5 ...
+2026-05-15 11:26:35,474 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 11:26:35,474 [INFO] Sleeping 10s before next poll ...
+2026-05-15 11:26:45,475 [INFO] Poll cycle 5 of 5 ...
+2026-05-15 11:26:45,477 [WARNING] [INTEGRITY FAIL] HKCU\Software\Microsoft\Windows\CurrentVersion\Run has drifted from baseline.
+2026-05-15 11:26:45,478 [INFO] Completed 5 cycles. Stopping.
